@@ -1,0 +1,1643 @@
+[
+  {
+    "id": "d7ad9724",
+    "timestamp": "2026-07-28T03:41:04.908287Z",
+    "level": "INFO",
+    "operation": "READ_CSV",
+    "message": "Loaded 'sample_data.csv' via pandas.read_csv",
+    "meta": {
+      "rows": 310,
+      "cols": 8
+    }
+  },
+  {
+    "id": "16239333",
+    "timestamp": "2026-07-28T03:41:04.909156Z",
+    "level": "SUCCESS",
+    "operation": "DATASET_REGISTERED",
+    "message": "Dataset registered as f8e4613e-4",
+    "meta": {
+      "elapsed_ms": 23.31
+    }
+  },
+  {
+    "id": "a9f2b2c4",
+    "timestamp": "2026-07-28T03:42:17.034500Z",
+    "level": "INFO",
+    "operation": "READ_CSV",
+    "message": "Loaded 'sample_data.csv' via pandas.read_csv",
+    "meta": {
+      "rows": 310,
+      "cols": 8
+    }
+  },
+  {
+    "id": "bd0506ef",
+    "timestamp": "2026-07-28T03:42:17.035495Z",
+    "level": "SUCCESS",
+    "operation": "DATASET_REGISTERED",
+    "message": "Dataset registered as c2222c6f-c",
+    "meta": {
+      "elapsed_ms": 34.14
+    }
+  },
+  {
+    "id": "e719ce53",
+    "timestamp": "2026-07-28T03:42:36.993551Z",
+    "level": "INFO",
+    "operation": "PIPELINE_START",
+    "message": "Running full analysis pipeline on dataset c2222c6f-c",
+    "meta": {}
+  },
+  {
+    "id": "1d4ab056",
+    "timestamp": "2026-07-28T03:42:36.997315Z",
+    "level": "INFO",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Building structural profile of dataset",
+    "meta": {}
+  },
+  {
+    "id": "1ede5a22",
+    "timestamp": "2026-07-28T03:42:37.039448Z",
+    "level": "SUCCESS",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Profiled 310 rows x 8 cols, 10 duplicate rows detected",
+    "meta": {}
+  },
+  {
+    "id": "7502fd0f",
+    "timestamp": "2026-07-28T03:42:37.050852Z",
+    "level": "INFO",
+    "operation": "CLEAN_SCAN",
+    "message": "Running dropna / drop_duplicates simulation",
+    "meta": {}
+  },
+  {
+    "id": "4476b12f",
+    "timestamp": "2026-07-28T03:42:37.077216Z",
+    "level": "SUCCESS",
+    "operation": "CLEAN_SCAN",
+    "message": "59 rows would be removed by a full clean",
+    "meta": {}
+  },
+  {
+    "id": "5ba2a0bb",
+    "timestamp": "2026-07-28T03:42:37.090535Z",
+    "level": "INFO",
+    "operation": "GROUPBY",
+    "message": "Grouping by 'order_id', aggregating 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "12c0096b",
+    "timestamp": "2026-07-28T03:42:37.118659Z",
+    "level": "SUCCESS",
+    "operation": "GROUPBY",
+    "message": "300 groups computed; 0 rows exceed their group mean",
+    "meta": {}
+  },
+  {
+    "id": "b5b623f0",
+    "timestamp": "2026-07-28T03:42:37.127975Z",
+    "level": "INFO",
+    "operation": "NUMPY_STATS",
+    "message": "Computing NumPy statistics for 6 numeric columns",
+    "meta": {}
+  },
+  {
+    "id": "5e9538de",
+    "timestamp": "2026-07-28T03:42:37.145302Z",
+    "level": "SUCCESS",
+    "operation": "NUMPY_STATS",
+    "message": "Statistics computed for columns: order_id, units_sold, unit_price, customer_rating, delivery_days, revenue",
+    "meta": {}
+  },
+  {
+    "id": "60714e70",
+    "timestamp": "2026-07-28T03:42:37.157996Z",
+    "level": "SUCCESS",
+    "operation": "QUALITY_SCORE",
+    "message": "Composite quality score: 97.8 (grade A)",
+    "meta": {}
+  },
+  {
+    "id": "4d7359db",
+    "timestamp": "2026-07-28T03:42:37.171082Z",
+    "level": "SUCCESS",
+    "operation": "PIPELINE_COMPLETE",
+    "message": "Full analysis complete for dataset c2222c6f-c",
+    "meta": {}
+  },
+  {
+    "id": "3d9e3fee",
+    "timestamp": "2026-07-28T03:42:39.609860Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'boxplot' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "d97b23a2",
+    "timestamp": "2026-07-28T03:42:39.801910Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'missingness' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "0defd1f4",
+    "timestamp": "2026-07-28T03:42:39.914027Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'correlation' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "6b623ac4",
+    "timestamp": "2026-07-28T03:42:40.009269Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'distribution' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "d17a5cd4",
+    "timestamp": "2026-07-28T03:49:49.708333Z",
+    "level": "SUCCESS",
+    "operation": "EXPORT_CSV",
+    "message": "Exported statistics summary to quality_report_c2222c6f-c_20260728_034949.csv",
+    "meta": {}
+  },
+  {
+    "id": "4fce434a",
+    "timestamp": "2026-07-28T03:49:53.838147Z",
+    "level": "SUCCESS",
+    "operation": "EXPORT_EXCEL",
+    "message": "Exported multi-sheet workbook to quality_report_c2222c6f-c_20260728_034953.xlsx via openpyxl",
+    "meta": {}
+  },
+  {
+    "id": "c4d2d9d2",
+    "timestamp": "2026-07-28T03:49:56.819394Z",
+    "level": "SUCCESS",
+    "operation": "EXPORT_JSON",
+    "message": "Exported full analysis JSON to quality_report_c2222c6f-c_20260728_034956.json",
+    "meta": {}
+  },
+  {
+    "id": "6947cf1a",
+    "timestamp": "2026-07-28T04:00:05.818713Z",
+    "level": "SUCCESS",
+    "operation": "EXPORT_JSON",
+    "message": "Exported full analysis JSON to quality_report_c2222c6f-c_20260728_040005.json",
+    "meta": {}
+  },
+  {
+    "id": "a57fc7cd",
+    "timestamp": "2026-07-28T04:16:39.455866Z",
+    "level": "INFO",
+    "operation": "READ_CSV",
+    "message": "Loaded 'sample_data.csv' via pandas.read_csv",
+    "meta": {
+      "rows": 310,
+      "cols": 8
+    }
+  },
+  {
+    "id": "8d23b583",
+    "timestamp": "2026-07-28T04:16:39.457151Z",
+    "level": "SUCCESS",
+    "operation": "DATASET_REGISTERED",
+    "message": "Dataset registered as a36e10b5-4",
+    "meta": {
+      "elapsed_ms": 19.73
+    }
+  },
+  {
+    "id": "617dc6b4",
+    "timestamp": "2026-07-28T04:16:47.870916Z",
+    "level": "INFO",
+    "operation": "PIPELINE_START",
+    "message": "Running full analysis pipeline on dataset a36e10b5-4",
+    "meta": {}
+  },
+  {
+    "id": "bb6182c5",
+    "timestamp": "2026-07-28T04:16:47.879058Z",
+    "level": "INFO",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Building structural profile of dataset",
+    "meta": {}
+  },
+  {
+    "id": "48afd2a4",
+    "timestamp": "2026-07-28T04:16:47.917849Z",
+    "level": "SUCCESS",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Profiled 310 rows x 8 cols, 10 duplicate rows detected",
+    "meta": {}
+  },
+  {
+    "id": "ee2b354f",
+    "timestamp": "2026-07-28T04:16:47.930200Z",
+    "level": "INFO",
+    "operation": "CLEAN_SCAN",
+    "message": "Running dropna / drop_duplicates simulation",
+    "meta": {}
+  },
+  {
+    "id": "56fa7c39",
+    "timestamp": "2026-07-28T04:16:47.949105Z",
+    "level": "SUCCESS",
+    "operation": "CLEAN_SCAN",
+    "message": "59 rows would be removed by a full clean",
+    "meta": {}
+  },
+  {
+    "id": "8ac4507c",
+    "timestamp": "2026-07-28T04:16:47.959025Z",
+    "level": "INFO",
+    "operation": "GROUPBY",
+    "message": "Grouping by 'order_id', aggregating 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "c2525c53",
+    "timestamp": "2026-07-28T04:16:47.984670Z",
+    "level": "SUCCESS",
+    "operation": "GROUPBY",
+    "message": "300 groups computed; 0 rows exceed their group mean",
+    "meta": {}
+  },
+  {
+    "id": "f61b77ff",
+    "timestamp": "2026-07-28T04:16:47.997870Z",
+    "level": "INFO",
+    "operation": "NUMPY_STATS",
+    "message": "Computing NumPy statistics for 6 numeric columns",
+    "meta": {}
+  },
+  {
+    "id": "cbd4e6f8",
+    "timestamp": "2026-07-28T04:16:48.011026Z",
+    "level": "SUCCESS",
+    "operation": "NUMPY_STATS",
+    "message": "Statistics computed for columns: order_id, units_sold, unit_price, customer_rating, delivery_days, revenue",
+    "meta": {}
+  },
+  {
+    "id": "25eb61b7",
+    "timestamp": "2026-07-28T04:16:48.022550Z",
+    "level": "SUCCESS",
+    "operation": "QUALITY_SCORE",
+    "message": "Composite quality score: 97.8 (grade A)",
+    "meta": {}
+  },
+  {
+    "id": "f0a323c9",
+    "timestamp": "2026-07-28T04:16:48.035381Z",
+    "level": "SUCCESS",
+    "operation": "PIPELINE_COMPLETE",
+    "message": "Full analysis complete for dataset a36e10b5-4",
+    "meta": {}
+  },
+  {
+    "id": "569d9ed5",
+    "timestamp": "2026-07-28T04:16:50.307397Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'boxplot' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "0fdbe4ac",
+    "timestamp": "2026-07-28T04:16:50.541041Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'missingness' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "50bf611d",
+    "timestamp": "2026-07-28T04:16:50.649628Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'distribution' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "203aace2",
+    "timestamp": "2026-07-28T04:16:50.762448Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'correlation' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "6fccc9d3",
+    "timestamp": "2026-07-28T04:21:55.020920Z",
+    "level": "INFO",
+    "operation": "READ_CSV",
+    "message": "Loaded 'messy_sample_data-2.csv' via pandas.read_csv",
+    "meta": {
+      "rows": 270,
+      "cols": 8
+    }
+  },
+  {
+    "id": "6fd715ba",
+    "timestamp": "2026-07-28T04:21:55.022519Z",
+    "level": "SUCCESS",
+    "operation": "DATASET_REGISTERED",
+    "message": "Dataset registered as d581014d-3",
+    "meta": {
+      "elapsed_ms": 16.14
+    }
+  },
+  {
+    "id": "cb4e8104",
+    "timestamp": "2026-07-28T04:21:57.415446Z",
+    "level": "INFO",
+    "operation": "PIPELINE_START",
+    "message": "Running full analysis pipeline on dataset d581014d-3",
+    "meta": {}
+  },
+  {
+    "id": "da43405c",
+    "timestamp": "2026-07-28T04:21:57.417824Z",
+    "level": "INFO",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Building structural profile of dataset",
+    "meta": {}
+  },
+  {
+    "id": "2d87789d",
+    "timestamp": "2026-07-28T04:21:57.451158Z",
+    "level": "SUCCESS",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Profiled 270 rows x 8 cols, 70 duplicate rows detected",
+    "meta": {}
+  },
+  {
+    "id": "9f8a7b28",
+    "timestamp": "2026-07-28T04:21:57.465491Z",
+    "level": "INFO",
+    "operation": "CLEAN_SCAN",
+    "message": "Running dropna / drop_duplicates simulation",
+    "meta": {}
+  },
+  {
+    "id": "7b8438d2",
+    "timestamp": "2026-07-28T04:21:57.487432Z",
+    "level": "SUCCESS",
+    "operation": "CLEAN_SCAN",
+    "message": "269 rows would be removed by a full clean",
+    "meta": {}
+  },
+  {
+    "id": "e8bab633",
+    "timestamp": "2026-07-28T04:21:57.513648Z",
+    "level": "INFO",
+    "operation": "GROUPBY",
+    "message": "Grouping by 'order_id', aggregating 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "8816fd7f",
+    "timestamp": "2026-07-28T04:21:57.554755Z",
+    "level": "SUCCESS",
+    "operation": "GROUPBY",
+    "message": "200 groups computed; 0 rows exceed their group mean",
+    "meta": {}
+  },
+  {
+    "id": "ea64d322",
+    "timestamp": "2026-07-28T04:21:57.567232Z",
+    "level": "INFO",
+    "operation": "NUMPY_STATS",
+    "message": "Computing NumPy statistics for 6 numeric columns",
+    "meta": {}
+  },
+  {
+    "id": "849bf6ca",
+    "timestamp": "2026-07-28T04:21:57.582443Z",
+    "level": "SUCCESS",
+    "operation": "NUMPY_STATS",
+    "message": "Statistics computed for columns: order_id, units_sold, unit_price, customer_rating, delivery_days, revenue",
+    "meta": {}
+  },
+  {
+    "id": "8800fee2",
+    "timestamp": "2026-07-28T04:21:57.594097Z",
+    "level": "SUCCESS",
+    "operation": "QUALITY_SCORE",
+    "message": "Composite quality score: 72.9 (grade C)",
+    "meta": {}
+  },
+  {
+    "id": "f2ef2100",
+    "timestamp": "2026-07-28T04:21:57.606155Z",
+    "level": "SUCCESS",
+    "operation": "PIPELINE_COMPLETE",
+    "message": "Full analysis complete for dataset d581014d-3",
+    "meta": {}
+  },
+  {
+    "id": "61f718dc",
+    "timestamp": "2026-07-28T04:21:59.794934Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'boxplot' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "0d309f42",
+    "timestamp": "2026-07-28T04:21:59.998701Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'distribution' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "62856f62",
+    "timestamp": "2026-07-28T04:22:00.108492Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'correlation' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "adf835fa",
+    "timestamp": "2026-07-28T04:22:00.184735Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'missingness' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "7294029b",
+    "timestamp": "2026-07-28T04:22:30.303531Z",
+    "level": "INFO",
+    "operation": "READ_CSV",
+    "message": "Loaded 'sample_data.csv' via pandas.read_csv",
+    "meta": {
+      "rows": 310,
+      "cols": 8
+    }
+  },
+  {
+    "id": "f9a8ee69",
+    "timestamp": "2026-07-28T04:22:30.309310Z",
+    "level": "SUCCESS",
+    "operation": "DATASET_REGISTERED",
+    "message": "Dataset registered as d40f3189-3",
+    "meta": {
+      "elapsed_ms": 16.37
+    }
+  },
+  {
+    "id": "6269aa23",
+    "timestamp": "2026-07-28T06:40:14.490108Z",
+    "level": "INFO",
+    "operation": "READ_CSV",
+    "message": "Loaded 'sample_data.csv' via pandas.read_csv",
+    "meta": {
+      "rows": 310,
+      "cols": 8
+    }
+  },
+  {
+    "id": "3acdd37b",
+    "timestamp": "2026-07-28T06:40:14.496132Z",
+    "level": "SUCCESS",
+    "operation": "DATASET_REGISTERED",
+    "message": "Dataset registered as ce5e03b4-7",
+    "meta": {
+      "elapsed_ms": 61.11
+    }
+  },
+  {
+    "id": "60119bef",
+    "timestamp": "2026-07-28T06:40:50.070676Z",
+    "level": "INFO",
+    "operation": "PIPELINE_START",
+    "message": "Running full analysis pipeline on dataset ce5e03b4-7",
+    "meta": {}
+  },
+  {
+    "id": "263622c4",
+    "timestamp": "2026-07-28T06:40:50.083073Z",
+    "level": "INFO",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Building structural profile of dataset",
+    "meta": {}
+  },
+  {
+    "id": "f9e3b195",
+    "timestamp": "2026-07-28T06:40:50.160416Z",
+    "level": "SUCCESS",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Profiled 310 rows x 8 cols, 10 duplicate rows detected",
+    "meta": {}
+  },
+  {
+    "id": "906a7018",
+    "timestamp": "2026-07-28T06:40:50.179498Z",
+    "level": "INFO",
+    "operation": "CLEAN_SCAN",
+    "message": "Running dropna / drop_duplicates simulation",
+    "meta": {}
+  },
+  {
+    "id": "00a52b3f",
+    "timestamp": "2026-07-28T06:40:50.203312Z",
+    "level": "SUCCESS",
+    "operation": "CLEAN_SCAN",
+    "message": "59 rows would be removed by a full clean",
+    "meta": {}
+  },
+  {
+    "id": "b9d47d0d",
+    "timestamp": "2026-07-28T06:40:50.223541Z",
+    "level": "INFO",
+    "operation": "GROUPBY",
+    "message": "Grouping by 'order_id', aggregating 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "3d80f623",
+    "timestamp": "2026-07-28T06:40:50.262667Z",
+    "level": "SUCCESS",
+    "operation": "GROUPBY",
+    "message": "300 groups computed; 0 rows exceed their group mean",
+    "meta": {}
+  },
+  {
+    "id": "08be12d1",
+    "timestamp": "2026-07-28T06:40:50.280972Z",
+    "level": "INFO",
+    "operation": "NUMPY_STATS",
+    "message": "Computing NumPy statistics for 6 numeric columns",
+    "meta": {}
+  },
+  {
+    "id": "2aad7f83",
+    "timestamp": "2026-07-28T06:40:50.301739Z",
+    "level": "SUCCESS",
+    "operation": "NUMPY_STATS",
+    "message": "Statistics computed for columns: order_id, units_sold, unit_price, customer_rating, delivery_days, revenue",
+    "meta": {}
+  },
+  {
+    "id": "d9362caf",
+    "timestamp": "2026-07-28T06:40:50.319192Z",
+    "level": "SUCCESS",
+    "operation": "QUALITY_SCORE",
+    "message": "Composite quality score: 97.8 (grade A)",
+    "meta": {}
+  },
+  {
+    "id": "090fc193",
+    "timestamp": "2026-07-28T06:40:50.343710Z",
+    "level": "SUCCESS",
+    "operation": "PIPELINE_COMPLETE",
+    "message": "Full analysis complete for dataset ce5e03b4-7",
+    "meta": {}
+  },
+  {
+    "id": "1d4c6462",
+    "timestamp": "2026-07-28T06:40:52.879405Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'boxplot' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "e3203f29",
+    "timestamp": "2026-07-28T06:40:53.292217Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'distribution' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "ea5ed150",
+    "timestamp": "2026-07-28T06:40:53.407841Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'missingness' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "e5d40ee9",
+    "timestamp": "2026-07-28T06:40:53.556493Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'correlation' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "35c0f3c4",
+    "timestamp": "2026-08-03T06:44:03.740053Z",
+    "level": "INFO",
+    "operation": "READ_CSV",
+    "message": "Loaded 'sample_data.csv' via pandas.read_csv",
+    "meta": {
+      "rows": 310,
+      "cols": 8
+    }
+  },
+  {
+    "id": "97d1045d",
+    "timestamp": "2026-08-03T06:44:03.748524Z",
+    "level": "SUCCESS",
+    "operation": "DATASET_REGISTERED",
+    "message": "Dataset registered as ebd0afa7-4",
+    "meta": {
+      "elapsed_ms": 65.84
+    }
+  },
+  {
+    "id": "e00d855d",
+    "timestamp": "2026-08-03T06:44:12.206585Z",
+    "level": "INFO",
+    "operation": "PIPELINE_START",
+    "message": "Running full analysis pipeline on dataset ebd0afa7-4",
+    "meta": {}
+  },
+  {
+    "id": "7ee592c7",
+    "timestamp": "2026-08-03T06:44:12.211653Z",
+    "level": "INFO",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Building structural profile of dataset",
+    "meta": {}
+  },
+  {
+    "id": "3d47be8c",
+    "timestamp": "2026-08-03T06:44:12.294146Z",
+    "level": "SUCCESS",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Profiled 310 rows x 8 cols, 10 duplicate rows detected",
+    "meta": {}
+  },
+  {
+    "id": "0e8a82c6",
+    "timestamp": "2026-08-03T06:44:12.310749Z",
+    "level": "INFO",
+    "operation": "CLEAN_SCAN",
+    "message": "Running dropna / drop_duplicates simulation",
+    "meta": {}
+  },
+  {
+    "id": "42bc4e3d",
+    "timestamp": "2026-08-03T06:44:12.333063Z",
+    "level": "SUCCESS",
+    "operation": "CLEAN_SCAN",
+    "message": "59 rows would be removed by a full clean",
+    "meta": {}
+  },
+  {
+    "id": "42e4401d",
+    "timestamp": "2026-08-03T06:44:12.348843Z",
+    "level": "INFO",
+    "operation": "GROUPBY",
+    "message": "Grouping by 'order_id', aggregating 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "bd99ccbf",
+    "timestamp": "2026-08-03T06:44:12.393655Z",
+    "level": "SUCCESS",
+    "operation": "GROUPBY",
+    "message": "300 groups computed; 0 rows exceed their group mean",
+    "meta": {}
+  },
+  {
+    "id": "60acef1a",
+    "timestamp": "2026-08-03T06:44:12.407987Z",
+    "level": "INFO",
+    "operation": "NUMPY_STATS",
+    "message": "Computing NumPy statistics for 6 numeric columns",
+    "meta": {}
+  },
+  {
+    "id": "2574457e",
+    "timestamp": "2026-08-03T06:44:12.426372Z",
+    "level": "SUCCESS",
+    "operation": "NUMPY_STATS",
+    "message": "Statistics computed for columns: order_id, units_sold, unit_price, customer_rating, delivery_days, revenue",
+    "meta": {}
+  },
+  {
+    "id": "a50b2984",
+    "timestamp": "2026-08-03T06:44:12.440951Z",
+    "level": "SUCCESS",
+    "operation": "QUALITY_SCORE",
+    "message": "Composite quality score: 97.8 (grade A)",
+    "meta": {}
+  },
+  {
+    "id": "a2367fab",
+    "timestamp": "2026-08-03T06:44:12.455601Z",
+    "level": "SUCCESS",
+    "operation": "PIPELINE_COMPLETE",
+    "message": "Full analysis complete for dataset ebd0afa7-4",
+    "meta": {}
+  },
+  {
+    "id": "e4703186",
+    "timestamp": "2026-08-03T06:44:15.207225Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'boxplot' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "584ef734",
+    "timestamp": "2026-08-03T06:44:15.387429Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'distribution' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "d99194e0",
+    "timestamp": "2026-08-03T06:44:15.501346Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'correlation' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "07289987",
+    "timestamp": "2026-08-03T06:44:15.581251Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'missingness' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "84fe3f39",
+    "timestamp": "2026-08-06T08:00:37.595257Z",
+    "level": "INFO",
+    "operation": "READ_CSV",
+    "message": "Loaded 'sample_data.csv' via pandas.read_csv",
+    "meta": {
+      "rows": 310,
+      "cols": 8
+    }
+  },
+  {
+    "id": "4d197b49",
+    "timestamp": "2026-08-06T08:00:37.598420Z",
+    "level": "SUCCESS",
+    "operation": "DATASET_REGISTERED",
+    "message": "Dataset registered as 2c2c56b0-3",
+    "meta": {
+      "elapsed_ms": 50.95
+    }
+  },
+  {
+    "id": "9611d1b4",
+    "timestamp": "2026-08-06T08:01:00.742403Z",
+    "level": "INFO",
+    "operation": "PIPELINE_START",
+    "message": "Running full analysis pipeline on dataset 2c2c56b0-3",
+    "meta": {}
+  },
+  {
+    "id": "a53d0bd4",
+    "timestamp": "2026-08-06T08:01:00.745784Z",
+    "level": "INFO",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Building structural profile of dataset",
+    "meta": {}
+  },
+  {
+    "id": "9f129ed3",
+    "timestamp": "2026-08-06T08:01:00.830606Z",
+    "level": "SUCCESS",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Profiled 310 rows x 8 cols, 10 duplicate rows detected",
+    "meta": {}
+  },
+  {
+    "id": "958df209",
+    "timestamp": "2026-08-06T08:01:00.846697Z",
+    "level": "INFO",
+    "operation": "CLEAN_SCAN",
+    "message": "Running dropna / drop_duplicates simulation",
+    "meta": {}
+  },
+  {
+    "id": "f8159558",
+    "timestamp": "2026-08-06T08:01:00.871141Z",
+    "level": "SUCCESS",
+    "operation": "CLEAN_SCAN",
+    "message": "59 rows would be removed by a full clean",
+    "meta": {}
+  },
+  {
+    "id": "728625b6",
+    "timestamp": "2026-08-06T08:01:00.886091Z",
+    "level": "INFO",
+    "operation": "GROUPBY",
+    "message": "Grouping by 'order_id', aggregating 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "6f1ddcc4",
+    "timestamp": "2026-08-06T08:01:00.930578Z",
+    "level": "SUCCESS",
+    "operation": "GROUPBY",
+    "message": "300 groups computed; 0 rows exceed their group mean",
+    "meta": {}
+  },
+  {
+    "id": "4461429b",
+    "timestamp": "2026-08-06T08:01:00.944831Z",
+    "level": "INFO",
+    "operation": "NUMPY_STATS",
+    "message": "Computing NumPy statistics for 6 numeric columns",
+    "meta": {}
+  },
+  {
+    "id": "7d95006e",
+    "timestamp": "2026-08-06T08:01:00.965275Z",
+    "level": "SUCCESS",
+    "operation": "NUMPY_STATS",
+    "message": "Statistics computed for columns: order_id, units_sold, unit_price, customer_rating, delivery_days, revenue",
+    "meta": {}
+  },
+  {
+    "id": "11341df7",
+    "timestamp": "2026-08-06T08:01:00.979647Z",
+    "level": "SUCCESS",
+    "operation": "QUALITY_SCORE",
+    "message": "Composite quality score: 97.8 (grade A)",
+    "meta": {}
+  },
+  {
+    "id": "0cea0ebc",
+    "timestamp": "2026-08-06T08:01:00.996337Z",
+    "level": "SUCCESS",
+    "operation": "PIPELINE_COMPLETE",
+    "message": "Full analysis complete for dataset 2c2c56b0-3",
+    "meta": {}
+  },
+  {
+    "id": "118f17a6",
+    "timestamp": "2026-08-06T08:01:03.426567Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'boxplot' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "6dc4faf9",
+    "timestamp": "2026-08-06T08:01:03.599875Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'distribution' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "5e9c440d",
+    "timestamp": "2026-08-06T08:01:03.692999Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'missingness' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "87d1779b",
+    "timestamp": "2026-08-06T08:01:03.817886Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'correlation' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "7e59b0b3",
+    "timestamp": "2026-08-06T08:02:26.820583Z",
+    "level": "INFO",
+    "operation": "READ_CSV",
+    "message": "Loaded 'messy_sample_data-2.csv' via pandas.read_csv",
+    "meta": {
+      "rows": 270,
+      "cols": 8
+    }
+  },
+  {
+    "id": "9162d292",
+    "timestamp": "2026-08-06T08:02:26.823672Z",
+    "level": "SUCCESS",
+    "operation": "DATASET_REGISTERED",
+    "message": "Dataset registered as a5dc0b87-a",
+    "meta": {
+      "elapsed_ms": 21.5
+    }
+  },
+  {
+    "id": "7d810235",
+    "timestamp": "2026-08-06T08:02:29.420694Z",
+    "level": "INFO",
+    "operation": "PIPELINE_START",
+    "message": "Running full analysis pipeline on dataset a5dc0b87-a",
+    "meta": {}
+  },
+  {
+    "id": "0912b21f",
+    "timestamp": "2026-08-06T08:02:29.426516Z",
+    "level": "INFO",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Building structural profile of dataset",
+    "meta": {}
+  },
+  {
+    "id": "f81e64ac",
+    "timestamp": "2026-08-06T08:02:29.461044Z",
+    "level": "SUCCESS",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Profiled 270 rows x 8 cols, 70 duplicate rows detected",
+    "meta": {}
+  },
+  {
+    "id": "f272bda1",
+    "timestamp": "2026-08-06T08:02:29.481069Z",
+    "level": "INFO",
+    "operation": "CLEAN_SCAN",
+    "message": "Running dropna / drop_duplicates simulation",
+    "meta": {}
+  },
+  {
+    "id": "93062bb5",
+    "timestamp": "2026-08-06T08:02:29.506375Z",
+    "level": "SUCCESS",
+    "operation": "CLEAN_SCAN",
+    "message": "269 rows would be removed by a full clean",
+    "meta": {}
+  },
+  {
+    "id": "0615d43c",
+    "timestamp": "2026-08-06T08:02:29.523070Z",
+    "level": "INFO",
+    "operation": "GROUPBY",
+    "message": "Grouping by 'order_id', aggregating 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "6eaf4d15",
+    "timestamp": "2026-08-06T08:02:29.557110Z",
+    "level": "SUCCESS",
+    "operation": "GROUPBY",
+    "message": "200 groups computed; 0 rows exceed their group mean",
+    "meta": {}
+  },
+  {
+    "id": "03759f72",
+    "timestamp": "2026-08-06T08:02:29.572091Z",
+    "level": "INFO",
+    "operation": "NUMPY_STATS",
+    "message": "Computing NumPy statistics for 6 numeric columns",
+    "meta": {}
+  },
+  {
+    "id": "3f8eae11",
+    "timestamp": "2026-08-06T08:02:29.591556Z",
+    "level": "SUCCESS",
+    "operation": "NUMPY_STATS",
+    "message": "Statistics computed for columns: order_id, units_sold, unit_price, customer_rating, delivery_days, revenue",
+    "meta": {}
+  },
+  {
+    "id": "520ea330",
+    "timestamp": "2026-08-06T08:02:29.606329Z",
+    "level": "SUCCESS",
+    "operation": "QUALITY_SCORE",
+    "message": "Composite quality score: 72.9 (grade C)",
+    "meta": {}
+  },
+  {
+    "id": "da216912",
+    "timestamp": "2026-08-06T08:02:29.623412Z",
+    "level": "SUCCESS",
+    "operation": "PIPELINE_COMPLETE",
+    "message": "Full analysis complete for dataset a5dc0b87-a",
+    "meta": {}
+  },
+  {
+    "id": "c4c1f052",
+    "timestamp": "2026-08-06T08:02:31.873188Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'boxplot' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "15b3a738",
+    "timestamp": "2026-08-06T08:02:32.174478Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'distribution' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "45d5de23",
+    "timestamp": "2026-08-06T08:02:32.266629Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'missingness' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "617dfb95",
+    "timestamp": "2026-08-06T08:02:32.404065Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'correlation' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "4ad54cbd",
+    "timestamp": "2026-08-10T07:04:29.636471Z",
+    "level": "INFO",
+    "operation": "READ_CSV",
+    "message": "Loaded 'sample_data.csv' via pandas.read_csv",
+    "meta": {
+      "rows": 310,
+      "cols": 8
+    }
+  },
+  {
+    "id": "5f7c4a37",
+    "timestamp": "2026-08-10T07:04:29.641452Z",
+    "level": "SUCCESS",
+    "operation": "DATASET_REGISTERED",
+    "message": "Dataset registered as 447e6859-1",
+    "meta": {
+      "elapsed_ms": 51.18
+    }
+  },
+  {
+    "id": "a213f0c7",
+    "timestamp": "2026-08-10T07:04:38.294794Z",
+    "level": "INFO",
+    "operation": "PIPELINE_START",
+    "message": "Running full analysis pipeline on dataset 447e6859-1",
+    "meta": {}
+  },
+  {
+    "id": "cd9bbf76",
+    "timestamp": "2026-08-10T07:04:38.321662Z",
+    "level": "INFO",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Building structural profile of dataset",
+    "meta": {}
+  },
+  {
+    "id": "1596a8d4",
+    "timestamp": "2026-08-10T07:04:38.436742Z",
+    "level": "SUCCESS",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Profiled 310 rows x 8 cols, 10 duplicate rows detected",
+    "meta": {}
+  },
+  {
+    "id": "cf905bd8",
+    "timestamp": "2026-08-10T07:04:38.469361Z",
+    "level": "INFO",
+    "operation": "CLEAN_SCAN",
+    "message": "Running dropna / drop_duplicates simulation",
+    "meta": {}
+  },
+  {
+    "id": "a7df53df",
+    "timestamp": "2026-08-10T07:04:38.509230Z",
+    "level": "SUCCESS",
+    "operation": "CLEAN_SCAN",
+    "message": "59 rows would be removed by a full clean",
+    "meta": {}
+  },
+  {
+    "id": "5b66b126",
+    "timestamp": "2026-08-10T07:04:38.535202Z",
+    "level": "INFO",
+    "operation": "GROUPBY",
+    "message": "Grouping by 'order_id', aggregating 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "35bac050",
+    "timestamp": "2026-08-10T07:04:38.596419Z",
+    "level": "SUCCESS",
+    "operation": "GROUPBY",
+    "message": "300 groups computed; 0 rows exceed their group mean",
+    "meta": {}
+  },
+  {
+    "id": "bc187a85",
+    "timestamp": "2026-08-10T07:04:38.625445Z",
+    "level": "INFO",
+    "operation": "NUMPY_STATS",
+    "message": "Computing NumPy statistics for 6 numeric columns",
+    "meta": {}
+  },
+  {
+    "id": "4b740d03",
+    "timestamp": "2026-08-10T07:04:38.654106Z",
+    "level": "SUCCESS",
+    "operation": "NUMPY_STATS",
+    "message": "Statistics computed for columns: order_id, units_sold, unit_price, customer_rating, delivery_days, revenue",
+    "meta": {}
+  },
+  {
+    "id": "2cc3d6e3",
+    "timestamp": "2026-08-10T07:04:38.675502Z",
+    "level": "SUCCESS",
+    "operation": "QUALITY_SCORE",
+    "message": "Composite quality score: 97.8 (grade A)",
+    "meta": {}
+  },
+  {
+    "id": "78b64b5b",
+    "timestamp": "2026-08-10T07:04:38.704448Z",
+    "level": "SUCCESS",
+    "operation": "PIPELINE_COMPLETE",
+    "message": "Full analysis complete for dataset 447e6859-1",
+    "meta": {}
+  },
+  {
+    "id": "163358b2",
+    "timestamp": "2026-08-10T07:04:41.479850Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'boxplot' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "f0db94d4",
+    "timestamp": "2026-08-10T07:04:41.678823Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'distribution' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "6c7c0cc0",
+    "timestamp": "2026-08-10T07:04:41.778593Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'missingness' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "43ddf514",
+    "timestamp": "2026-08-10T07:04:41.927612Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'correlation' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "14e82ee2",
+    "timestamp": "2026-08-10T07:07:49.230569Z",
+    "level": "SUCCESS",
+    "operation": "EXPORT_CSV",
+    "message": "Exported statistics summary to quality_report_447e6859-1_20260810_070749.csv",
+    "meta": {}
+  },
+  {
+    "id": "49027f68",
+    "timestamp": "2026-08-10T07:09:22.414325Z",
+    "level": "INFO",
+    "operation": "READ_CSV",
+    "message": "Loaded 'messy_sample_data-2.csv' via pandas.read_csv",
+    "meta": {
+      "rows": 270,
+      "cols": 8
+    }
+  },
+  {
+    "id": "41d1ce5a",
+    "timestamp": "2026-08-10T07:09:22.423096Z",
+    "level": "SUCCESS",
+    "operation": "DATASET_REGISTERED",
+    "message": "Dataset registered as 8aaabd1d-e",
+    "meta": {
+      "elapsed_ms": 37.93
+    }
+  },
+  {
+    "id": "708f982b",
+    "timestamp": "2026-08-10T07:09:24.955174Z",
+    "level": "INFO",
+    "operation": "PIPELINE_START",
+    "message": "Running full analysis pipeline on dataset 8aaabd1d-e",
+    "meta": {}
+  },
+  {
+    "id": "94f99f8f",
+    "timestamp": "2026-08-10T07:09:24.961862Z",
+    "level": "INFO",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Building structural profile of dataset",
+    "meta": {}
+  },
+  {
+    "id": "5e6a1b82",
+    "timestamp": "2026-08-10T07:09:25.027266Z",
+    "level": "SUCCESS",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Profiled 270 rows x 8 cols, 70 duplicate rows detected",
+    "meta": {}
+  },
+  {
+    "id": "205bc376",
+    "timestamp": "2026-08-10T07:09:25.049081Z",
+    "level": "INFO",
+    "operation": "CLEAN_SCAN",
+    "message": "Running dropna / drop_duplicates simulation",
+    "meta": {}
+  },
+  {
+    "id": "8c92c068",
+    "timestamp": "2026-08-10T07:09:25.078616Z",
+    "level": "SUCCESS",
+    "operation": "CLEAN_SCAN",
+    "message": "269 rows would be removed by a full clean",
+    "meta": {}
+  },
+  {
+    "id": "42d5f204",
+    "timestamp": "2026-08-10T07:09:25.111096Z",
+    "level": "INFO",
+    "operation": "GROUPBY",
+    "message": "Grouping by 'order_id', aggregating 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "faaa35a2",
+    "timestamp": "2026-08-10T07:09:25.161534Z",
+    "level": "SUCCESS",
+    "operation": "GROUPBY",
+    "message": "200 groups computed; 0 rows exceed their group mean",
+    "meta": {}
+  },
+  {
+    "id": "bef16f47",
+    "timestamp": "2026-08-10T07:09:25.189048Z",
+    "level": "INFO",
+    "operation": "NUMPY_STATS",
+    "message": "Computing NumPy statistics for 6 numeric columns",
+    "meta": {}
+  },
+  {
+    "id": "2eb7e5bc",
+    "timestamp": "2026-08-10T07:09:25.211819Z",
+    "level": "SUCCESS",
+    "operation": "NUMPY_STATS",
+    "message": "Statistics computed for columns: order_id, units_sold, unit_price, customer_rating, delivery_days, revenue",
+    "meta": {}
+  },
+  {
+    "id": "5f70dc4e",
+    "timestamp": "2026-08-10T07:09:25.235506Z",
+    "level": "SUCCESS",
+    "operation": "QUALITY_SCORE",
+    "message": "Composite quality score: 72.9 (grade C)",
+    "meta": {}
+  },
+  {
+    "id": "934727e0",
+    "timestamp": "2026-08-10T07:09:25.261032Z",
+    "level": "SUCCESS",
+    "operation": "PIPELINE_COMPLETE",
+    "message": "Full analysis complete for dataset 8aaabd1d-e",
+    "meta": {}
+  },
+  {
+    "id": "cb797caf",
+    "timestamp": "2026-08-10T07:09:27.678072Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'boxplot' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "d257d416",
+    "timestamp": "2026-08-10T07:09:27.980815Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'distribution' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "22ae3aec",
+    "timestamp": "2026-08-10T07:09:28.107412Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'missingness' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "764ba210",
+    "timestamp": "2026-08-10T07:09:28.242754Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'correlation' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "a80e586f",
+    "timestamp": "2026-08-10T07:10:49.329310Z",
+    "level": "INFO",
+    "operation": "READ_CSV",
+    "message": "Loaded 'sample_data.csv' via pandas.read_csv",
+    "meta": {
+      "rows": 310,
+      "cols": 8
+    }
+  },
+  {
+    "id": "39adb5c3",
+    "timestamp": "2026-08-10T07:10:49.335343Z",
+    "level": "SUCCESS",
+    "operation": "DATASET_REGISTERED",
+    "message": "Dataset registered as 47c2affa-d",
+    "meta": {
+      "elapsed_ms": 32.18
+    }
+  },
+  {
+    "id": "8e0be8c6",
+    "timestamp": "2026-08-10T07:10:53.211856Z",
+    "level": "INFO",
+    "operation": "PIPELINE_START",
+    "message": "Running full analysis pipeline on dataset 47c2affa-d",
+    "meta": {}
+  },
+  {
+    "id": "6a0a530c",
+    "timestamp": "2026-08-10T07:10:53.220575Z",
+    "level": "INFO",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Building structural profile of dataset",
+    "meta": {}
+  },
+  {
+    "id": "b47a6790",
+    "timestamp": "2026-08-10T07:10:53.287772Z",
+    "level": "SUCCESS",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Profiled 310 rows x 8 cols, 10 duplicate rows detected",
+    "meta": {}
+  },
+  {
+    "id": "772fdbe9",
+    "timestamp": "2026-08-10T07:10:53.319939Z",
+    "level": "INFO",
+    "operation": "CLEAN_SCAN",
+    "message": "Running dropna / drop_duplicates simulation",
+    "meta": {}
+  },
+  {
+    "id": "f1d8f0cd",
+    "timestamp": "2026-08-10T07:10:53.358501Z",
+    "level": "SUCCESS",
+    "operation": "CLEAN_SCAN",
+    "message": "59 rows would be removed by a full clean",
+    "meta": {}
+  },
+  {
+    "id": "8428fdc2",
+    "timestamp": "2026-08-10T07:10:53.386134Z",
+    "level": "INFO",
+    "operation": "GROUPBY",
+    "message": "Grouping by 'order_id', aggregating 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "a5794f39",
+    "timestamp": "2026-08-10T07:10:53.433037Z",
+    "level": "SUCCESS",
+    "operation": "GROUPBY",
+    "message": "300 groups computed; 0 rows exceed their group mean",
+    "meta": {}
+  },
+  {
+    "id": "5b62ecb3",
+    "timestamp": "2026-08-10T07:10:53.464579Z",
+    "level": "INFO",
+    "operation": "NUMPY_STATS",
+    "message": "Computing NumPy statistics for 6 numeric columns",
+    "meta": {}
+  },
+  {
+    "id": "d0aecfd4",
+    "timestamp": "2026-08-10T07:10:53.488539Z",
+    "level": "SUCCESS",
+    "operation": "NUMPY_STATS",
+    "message": "Statistics computed for columns: order_id, units_sold, unit_price, customer_rating, delivery_days, revenue",
+    "meta": {}
+  },
+  {
+    "id": "7bc758e9",
+    "timestamp": "2026-08-10T07:10:53.517663Z",
+    "level": "SUCCESS",
+    "operation": "QUALITY_SCORE",
+    "message": "Composite quality score: 97.8 (grade A)",
+    "meta": {}
+  },
+  {
+    "id": "da2a706d",
+    "timestamp": "2026-08-10T07:10:53.541410Z",
+    "level": "SUCCESS",
+    "operation": "PIPELINE_COMPLETE",
+    "message": "Full analysis complete for dataset 47c2affa-d",
+    "meta": {}
+  },
+  {
+    "id": "a9f03054",
+    "timestamp": "2026-08-10T07:10:56.137651Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'boxplot' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "a1f0668a",
+    "timestamp": "2026-08-10T07:10:56.430350Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'distribution' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "1cabdfb4",
+    "timestamp": "2026-08-10T07:10:56.557111Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'missingness' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "5ce724cf",
+    "timestamp": "2026-08-10T07:10:56.700450Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'correlation' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "3512c9c9",
+    "timestamp": "2026-08-10T07:13:11.676907Z",
+    "level": "SUCCESS",
+    "operation": "EXPORT_CSV",
+    "message": "Exported statistics summary to quality_report_47c2affa-d_20260810_071311.csv",
+    "meta": {}
+  },
+  {
+    "id": "392e7a36",
+    "timestamp": "2026-08-10T07:13:25.858340Z",
+    "level": "INFO",
+    "operation": "READ_CSV",
+    "message": "Loaded 'messy_sample_data-2.csv' via pandas.read_csv",
+    "meta": {
+      "rows": 270,
+      "cols": 8
+    }
+  },
+  {
+    "id": "5eef9d8e",
+    "timestamp": "2026-08-10T07:13:25.869265Z",
+    "level": "SUCCESS",
+    "operation": "DATASET_REGISTERED",
+    "message": "Dataset registered as b2f2c76b-c",
+    "meta": {
+      "elapsed_ms": 34.04
+    }
+  },
+  {
+    "id": "012f25fa",
+    "timestamp": "2026-08-10T07:13:27.588796Z",
+    "level": "INFO",
+    "operation": "PIPELINE_START",
+    "message": "Running full analysis pipeline on dataset b2f2c76b-c",
+    "meta": {}
+  },
+  {
+    "id": "3b376d0e",
+    "timestamp": "2026-08-10T07:13:27.618154Z",
+    "level": "INFO",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Building structural profile of dataset",
+    "meta": {}
+  },
+  {
+    "id": "df622ae8",
+    "timestamp": "2026-08-10T07:13:27.681637Z",
+    "level": "SUCCESS",
+    "operation": "PROFILE_STRUCTURE",
+    "message": "Profiled 270 rows x 8 cols, 70 duplicate rows detected",
+    "meta": {}
+  },
+  {
+    "id": "74654d00",
+    "timestamp": "2026-08-10T07:13:27.718206Z",
+    "level": "INFO",
+    "operation": "CLEAN_SCAN",
+    "message": "Running dropna / drop_duplicates simulation",
+    "meta": {}
+  },
+  {
+    "id": "bbb1476c",
+    "timestamp": "2026-08-10T07:13:27.762990Z",
+    "level": "SUCCESS",
+    "operation": "CLEAN_SCAN",
+    "message": "269 rows would be removed by a full clean",
+    "meta": {}
+  },
+  {
+    "id": "e1ec2f61",
+    "timestamp": "2026-08-10T07:13:27.788816Z",
+    "level": "INFO",
+    "operation": "GROUPBY",
+    "message": "Grouping by 'order_id', aggregating 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "3c581feb",
+    "timestamp": "2026-08-10T07:13:27.830993Z",
+    "level": "SUCCESS",
+    "operation": "GROUPBY",
+    "message": "200 groups computed; 0 rows exceed their group mean",
+    "meta": {}
+  },
+  {
+    "id": "4aa79575",
+    "timestamp": "2026-08-10T07:13:27.850906Z",
+    "level": "INFO",
+    "operation": "NUMPY_STATS",
+    "message": "Computing NumPy statistics for 6 numeric columns",
+    "meta": {}
+  },
+  {
+    "id": "7d558119",
+    "timestamp": "2026-08-10T07:13:27.879771Z",
+    "level": "SUCCESS",
+    "operation": "NUMPY_STATS",
+    "message": "Statistics computed for columns: order_id, units_sold, unit_price, customer_rating, delivery_days, revenue",
+    "meta": {}
+  },
+  {
+    "id": "334a2108",
+    "timestamp": "2026-08-10T07:13:27.902803Z",
+    "level": "SUCCESS",
+    "operation": "QUALITY_SCORE",
+    "message": "Composite quality score: 72.9 (grade C)",
+    "meta": {}
+  },
+  {
+    "id": "cabc680f",
+    "timestamp": "2026-08-10T07:13:27.930735Z",
+    "level": "SUCCESS",
+    "operation": "PIPELINE_COMPLETE",
+    "message": "Full analysis complete for dataset b2f2c76b-c",
+    "meta": {}
+  },
+  {
+    "id": "dd2d8aba",
+    "timestamp": "2026-08-10T07:13:30.230248Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'boxplot' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "8dae6cfc",
+    "timestamp": "2026-08-10T07:13:30.520212Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'distribution' chart for column 'customer_rating'",
+    "meta": {}
+  },
+  {
+    "id": "6702e574",
+    "timestamp": "2026-08-10T07:13:30.676301Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'correlation' chart for column 'order_id'",
+    "meta": {}
+  },
+  {
+    "id": "4fb12865",
+    "timestamp": "2026-08-10T07:13:30.794164Z",
+    "level": "INFO",
+    "operation": "CHART_RENDER",
+    "message": "Rendered 'missingness' chart for column 'order_id'",
+    "meta": {}
+  }
+]

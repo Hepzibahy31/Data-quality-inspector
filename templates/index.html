@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SIGNAL — Intelligent Data Quality Inspector</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+<!-- ambient scan-grid backdrop -->
+<div class="scan-grid" aria-hidden="true"></div>
+<div class="scan-sweep" aria-hidden="true"></div>
+
+<header class="topbar">
+  <div class="brand">
+    <span class="brand-mark">◈</span>
+    <div class="brand-text">
+      <span class="brand-name">SIGNAL</span>
+      <span class="brand-sub">Intelligent Data Quality Inspector</span>
+    </div>
+  </div>
+  <nav class="topbar-status">
+    <div class="status-dot" id="engineStatusDot"></div>
+    <span id="engineStatusText">ENGINE IDLE</span>
+    <span class="divider">/</span>
+    <span>pandas + NumPy · Flask · matplotlib</span>
+  </nav>
+</header>
+
+<main class="layout">
+
+  <!-- ============ HERO / INTAKE ============ -->
+  <section class="panel intake-panel" id="intakePanel">
+    <div class="panel-label"><span class="eyebrow">01 — INTAKE</span></div>
+    <h1 class="hero-title">Point it at your data.<br><span class="accent">It reads the noise.</span></h1>
+    <p class="hero-copy">
+      Drop a CSV, Excel, or JSON file into the scanner. SIGNAL runs it through a full
+      pandas &amp; NumPy diagnostic pass — nulls, duplicates, distributions, outliers,
+      group behaviour — and renders a live quality report with charts, exports, and an audit log.
+    </p>
+
+    <div class="dropzone" id="dropzone">
+      <input type="file" id="fileInput" accept=".csv,.xlsx,.xls,.json" hidden>
+      <div class="dropzone-inner">
+        <div class="scanner-icon">
+          <svg width="52" height="52" viewBox="0 0 52 52" fill="none">
+            <rect x="6" y="10" width="40" height="32" rx="3" stroke="currentColor" stroke-width="2"/>
+            <path d="M6 20H46" stroke="currentColor" stroke-width="2"/>
+            <circle cx="13" cy="15" r="1.6" fill="currentColor"/>
+            <circle cx="18" cy="15" r="1.6" fill="currentColor"/>
+            <path d="M14 28L20 34L38 18" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" class="check-path"/>
+          </svg>
+        </div>
+        <p class="dropzone-title">Drag file to scan, or <span class="link-like" id="browseLink">browse</span></p>
+        <p class="dropzone-sub">.CSV · .XLSX · .XLS · .JSON — up to 25MB</p>
+      </div>
+    </div>
+
+    <div class="intake-actions">
+      <button class="btn btn-ghost" id="sampleBtn">▷ Load sample dataset</button>
+      <div class="file-chip" id="fileChip" hidden>
+        <span id="fileChipName">—</span>
+        <button class="chip-clear" id="fileChipClear" title="Remove file">✕</button>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ CONFIG (group-by controls) ============ -->
+  <section class="panel config-panel" id="configPanel" hidden>
+    <div class="panel-label"><span class="eyebrow">02 — CONFIGURE</span></div>
+    <h2 class="panel-title">Tune the group-by lens</h2>
+    <p class="panel-sub">Choose the categorical column to group by and the numeric column to aggregate. This drives the groupby / sort / merge / filter pass.</p>
+    <div class="config-row">
+      <label>
+        <span>Group by (category)</span>
+        <select id="groupColSelect"></select>
+      </label>
+      <label>
+        <span>Aggregate (numeric)</span>
+        <select id="aggColSelect"></select>
+      </label>
+      <button class="btn btn-primary" id="runAnalysisBtn">
+        <span class="btn-icon">⌁</span> Run full analysis
+      </button>
+    </div>
+  </section>
+
+  <!-- ============ LOADING SCAN STATE ============ -->
+  <section class="panel scan-loading" id="scanLoading" hidden>
+    <div class="scanline-box">
+      <div class="scanline-sweep"></div>
+      <div class="scan-readout" id="scanReadout">INITIALISING PANDAS PIPELINE…</div>
+    </div>
+  </section>
+
+  <!-- ============ RESULTS ============ -->
+  <section class="results" id="results" hidden>
+
+    <!-- Quality Score -->
+    <div class="panel score-panel">
+      <div class="panel-label"><span class="eyebrow">03 — VERDICT</span></div>
+      <div class="score-layout">
+        <div class="score-dial-wrap">
+          <svg class="score-dial" width="180" height="180" viewBox="0 0 180 180">
+            <circle cx="90" cy="90" r="76" class="dial-track"/>
+            <circle cx="90" cy="90" r="76" class="dial-fill" id="dialFill"/>
+          </svg>
+          <div class="score-dial-label">
+            <span class="score-number" id="scoreNumber">--</span>
+            <span class="score-grade" id="scoreGrade">—</span>
+          </div>
+        </div>
+        <div class="score-detail">
+          <p class="verdict-text" id="verdictText">Awaiting analysis…</p>
+          <div class="score-bars">
+            <div class="score-bar-row">
+              <span>Completeness</span>
+              <div class="bar-track"><div class="bar-fill" id="barCompleteness"></div></div>
+              <span id="valCompleteness">—</span>
+            </div>
+            <div class="score-bar-row">
+              <span>Uniqueness</span>
+              <div class="bar-track"><div class="bar-fill" id="barUniqueness"></div></div>
+              <span id="valUniqueness">—</span>
+            </div>
+            <div class="score-bar-row">
+              <span>Consistency</span>
+              <div class="bar-track"><div class="bar-fill" id="barConsistency"></div></div>
+              <span id="valConsistency">—</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Structural stat tiles -->
+    <div class="panel">
+      <div class="panel-label"><span class="eyebrow">04 — STRUCTURE</span></div>
+      <div class="tile-grid" id="structureTiles"></div>
+    </div>
+
+    <!-- Charts -->
+    <div class="panel">
+      <div class="panel-label"><span class="eyebrow">05 — VISUAL DIAGNOSTICS</span></div>
+      <div class="chart-controls">
+        <label>
+          <span>Numeric column</span>
+          <select id="chartColSelect"></select>
+        </label>
+      </div>
+      <div class="chart-grid">
+        <div class="chart-card"><h3>Missingness by column</h3><img id="chartMissing" class="chart-img" alt=""><div class="chart-loading" id="loadMissing">rendering…</div></div>
+        <div class="chart-card"><h3>Distribution + mean</h3><img id="chartDist" class="chart-img" alt=""><div class="chart-loading" id="loadDist">rendering…</div></div>
+        <div class="chart-card"><h3>Outlier scan (IQR box)</h3><img id="chartBox" class="chart-img" alt=""><div class="chart-loading" id="loadBox">rendering…</div></div>
+        <div class="chart-card"><h3>Correlation matrix</h3><img id="chartCorr" class="chart-img" alt=""><div class="chart-loading" id="loadCorr">rendering…</div></div>
+      </div>
+    </div>
+
+    <!-- NumPy stats table -->
+    <div class="panel">
+      <div class="panel-label"><span class="eyebrow">06 — NUMPY STATISTICS</span></div>
+      <div class="table-wrap">
+        <table class="data-table" id="statsTable">
+          <thead>
+            <tr>
+              <th>Column</th><th>Mean</th><th>Median</th><th>Std Dev</th>
+              <th>P25</th><th>P75</th><th>P99</th><th>IQR Outliers</th><th>Z Outliers</th>
+            </tr>
+          </thead>
+          <tbody id="statsTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Group summary -->
+    <div class="panel" id="groupPanel">
+      <div class="panel-label"><span class="eyebrow">07 — GROUP BEHAVIOUR</span></div>
+      <p class="panel-sub" id="groupSubtext">—</p>
+      <div class="table-wrap">
+        <table class="data-table" id="groupTable">
+          <thead>
+            <tr><th>Group</th><th>Count</th><th>Mean</th><th>Median</th><th>Std</th><th>Min</th><th>Max</th><th>Sum</th></tr>
+          </thead>
+          <tbody id="groupTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Data preview -->
+    <div class="panel">
+      <div class="panel-label"><span class="eyebrow">08 — RAW PREVIEW</span></div>
+      <div class="table-wrap">
+        <table class="data-table" id="previewTable">
+          <thead id="previewTableHead"></thead>
+          <tbody id="previewTableBody"></tbody>
+        </table>
+      </div>
+    </div>
+
+    <!-- Exports -->
+    <div class="panel export-panel">
+      <div class="panel-label"><span class="eyebrow">09 — EXPORT REPORT</span></div>
+      <div class="export-row">
+        <button class="btn btn-outline" data-fmt="csv">⇩ CSV summary</button>
+        <button class="btn btn-outline" data-fmt="xlsx">⇩ Excel workbook</button>
+        <button class="btn btn-outline" data-fmt="json">⇩ JSON report</button>
+      </div>
+    </div>
+
+  </section>
+
+  <!-- ============ LIVE ACTIVITY LOG ============ -->
+  <aside class="console-panel" id="consolePanel">
+    <div class="console-header">
+      <span class="console-title">⌘ ACTIVITY LOG</span>
+      <span class="console-live"><span class="live-dot"></span>LIVE</span>
+    </div>
+    <div class="console-body" id="consoleBody"></div>
+  </aside>
+
+</main>
+
+<footer class="footer">
+  <span>SIGNAL Data Quality Inspector — Python · Flask · Pandas · NumPy · Matplotlib · OpenPyXL</span>
+</footer>
+
+<script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>

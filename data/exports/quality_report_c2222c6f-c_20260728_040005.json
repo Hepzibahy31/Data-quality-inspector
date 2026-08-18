@@ -1,0 +1,3609 @@
+{
+  "dataset_id": "c2222c6f-c",
+  "source_name": "sample_data.csv",
+  "structure": {
+    "shape": {
+      "rows": 310,
+      "cols": 8
+    },
+    "columns": [
+      "order_id",
+      "region",
+      "category",
+      "units_sold",
+      "unit_price",
+      "customer_rating",
+      "delivery_days",
+      "revenue"
+    ],
+    "dtypes": {
+      "order_id": "int64",
+      "region": "str",
+      "category": "str",
+      "units_sold": "int64",
+      "unit_price": "float64",
+      "customer_rating": "float64",
+      "delivery_days": "float64",
+      "revenue": "float64"
+    },
+    "numeric_columns": [
+      "order_id",
+      "units_sold",
+      "unit_price",
+      "customer_rating",
+      "delivery_days",
+      "revenue"
+    ],
+    "null_counts": {
+      "order_id": 0,
+      "region": 0,
+      "category": 0,
+      "units_sold": 0,
+      "unit_price": 19,
+      "customer_rating": 20,
+      "delivery_days": 18,
+      "revenue": 0
+    },
+    "null_percent": {
+      "order_id": 0.0,
+      "region": 0.0,
+      "category": 0.0,
+      "units_sold": 0.0,
+      "unit_price": 6.13,
+      "customer_rating": 6.45,
+      "delivery_days": 5.81,
+      "revenue": 0.0
+    },
+    "duplicate_rows": 10,
+    "describe": {
+      "order_id": {
+        "count": 310.0,
+        "unique": "",
+        "top": "",
+        "freq": "",
+        "mean": 1151.1903225806452,
+        "std": 86.0992460184417,
+        "min": 1001.0,
+        "25%": 1077.25,
+        "50%": 1151.5,
+        "75%": 1224.75,
+        "max": 1300.0
+      },
+      "region": {
+        "count": 310,
+        "unique": 4,
+        "top": "South",
+        "freq": 92,
+        "mean": "",
+        "std": "",
+        "min": "",
+        "25%": "",
+        "50%": "",
+        "75%": "",
+        "max": ""
+      },
+      "category": {
+        "count": 310,
+        "unique": 5,
+        "top": "Toys",
+        "freq": 78,
+        "mean": "",
+        "std": "",
+        "min": "",
+        "25%": "",
+        "50%": "",
+        "75%": "",
+        "max": ""
+      },
+      "units_sold": {
+        "count": 310.0,
+        "unique": "",
+        "top": "",
+        "freq": "",
+        "mean": 60.8741935483871,
+        "std": 35.54622741344169,
+        "min": 1.0,
+        "25%": 29.0,
+        "50%": 64.0,
+        "75%": 92.0,
+        "max": 119.0
+      },
+      "unit_price": {
+        "count": 291.0,
+        "unique": "",
+        "top": "",
+        "freq": "",
+        "mean": 294.38742198711657,
+        "std": 396.590511921827,
+        "min": 5.61,
+        "25%": 126.21000000000001,
+        "50%": 249.6,
+        "75%": 376.73,
+        "max": 3807.6660075367777
+      },
+      "customer_rating": {
+        "count": 290.0,
+        "unique": "",
+        "top": "",
+        "freq": "",
+        "mean": 4.173103448275862,
+        "std": 0.5677607533093925,
+        "min": 2.01,
+        "25%": 3.8225,
+        "50%": 4.22,
+        "75%": 4.58,
+        "max": 5.0
+      },
+      "delivery_days": {
+        "count": 292.0,
+        "unique": "",
+        "top": "",
+        "freq": "",
+        "mean": 7.6438356164383565,
+        "std": 4.037180680768925,
+        "min": 1.0,
+        "25%": 4.0,
+        "50%": 7.5,
+        "75%": 11.0,
+        "max": 14.0
+      },
+      "revenue": {
+        "count": 310.0,
+        "unique": "",
+        "top": "",
+        "freq": "",
+        "mean": 15376.098290322583,
+        "std": 13782.679847111547,
+        "min": 69.84,
+        "25%": 3649.5975,
+        "50%": 11716.95,
+        "75%": 24289.055,
+        "max": 58859.78
+      }
+    },
+    "memory_kb": 47.73
+  },
+  "cleaning": {
+    "original_rows": 310,
+    "rows_with_any_null": 52,
+    "rows_after_dropna": 258,
+    "rows_after_drop_duplicates": 300,
+    "rows_after_full_clean": 251,
+    "rows_removed_total": 59,
+    "sample_null_rows": [
+      {
+        "order_id": 1015,
+        "region": "East",
+        "category": "Grocery",
+        "units_sold": 82,
+        "unit_price": null,
+        "customer_rating": 4.37,
+        "delivery_days": 11.0,
+        "revenue": 23871.84
+      },
+      {
+        "order_id": 1017,
+        "region": "East",
+        "category": "Home",
+        "units_sold": 30,
+        "unit_price": 326.37,
+        "customer_rating": 4.67,
+        "delivery_days": null,
+        "revenue": 9791.1
+      },
+      {
+        "order_id": 1018,
+        "region": "North",
+        "category": "Home",
+        "units_sold": 32,
+        "unit_price": 470.59,
+        "customer_rating": null,
+        "delivery_days": 9.0,
+        "revenue": 15058.88
+      },
+      {
+        "order_id": 1028,
+        "region": "West",
+        "category": "Electronics",
+        "units_sold": 44,
+        "unit_price": 307.44,
+        "customer_rating": null,
+        "delivery_days": 1.0,
+        "revenue": 13527.36
+      },
+      {
+        "order_id": 1031,
+        "region": "South",
+        "category": "Apparel",
+        "units_sold": 88,
+        "unit_price": null,
+        "customer_rating": 4.21,
+        "delivery_days": 10.0,
+        "revenue": 18246.8
+      }
+    ]
+  },
+  "groups": {
+    "available": true,
+    "group_col": "order_id",
+    "agg_col": "order_id",
+    "grouped_table": [
+      {
+        "order_id": 1300,
+        "count": 1,
+        "mean": 1300.0,
+        "median": 1300.0,
+        "std": null,
+        "min": 1300,
+        "max": 1300,
+        "sum": 1300
+      },
+      {
+        "order_id": 1299,
+        "count": 1,
+        "mean": 1299.0,
+        "median": 1299.0,
+        "std": null,
+        "min": 1299,
+        "max": 1299,
+        "sum": 1299
+      },
+      {
+        "order_id": 1298,
+        "count": 1,
+        "mean": 1298.0,
+        "median": 1298.0,
+        "std": null,
+        "min": 1298,
+        "max": 1298,
+        "sum": 1298
+      },
+      {
+        "order_id": 1297,
+        "count": 1,
+        "mean": 1297.0,
+        "median": 1297.0,
+        "std": null,
+        "min": 1297,
+        "max": 1297,
+        "sum": 1297
+      },
+      {
+        "order_id": 1296,
+        "count": 1,
+        "mean": 1296.0,
+        "median": 1296.0,
+        "std": null,
+        "min": 1296,
+        "max": 1296,
+        "sum": 1296
+      },
+      {
+        "order_id": 1295,
+        "count": 1,
+        "mean": 1295.0,
+        "median": 1295.0,
+        "std": null,
+        "min": 1295,
+        "max": 1295,
+        "sum": 1295
+      },
+      {
+        "order_id": 1294,
+        "count": 1,
+        "mean": 1294.0,
+        "median": 1294.0,
+        "std": null,
+        "min": 1294,
+        "max": 1294,
+        "sum": 1294
+      },
+      {
+        "order_id": 1293,
+        "count": 1,
+        "mean": 1293.0,
+        "median": 1293.0,
+        "std": null,
+        "min": 1293,
+        "max": 1293,
+        "sum": 1293
+      },
+      {
+        "order_id": 1292,
+        "count": 1,
+        "mean": 1292.0,
+        "median": 1292.0,
+        "std": null,
+        "min": 1292,
+        "max": 1292,
+        "sum": 1292
+      },
+      {
+        "order_id": 1291,
+        "count": 1,
+        "mean": 1291.0,
+        "median": 1291.0,
+        "std": null,
+        "min": 1291,
+        "max": 1291,
+        "sum": 1291
+      },
+      {
+        "order_id": 1290,
+        "count": 1,
+        "mean": 1290.0,
+        "median": 1290.0,
+        "std": null,
+        "min": 1290,
+        "max": 1290,
+        "sum": 1290
+      },
+      {
+        "order_id": 1289,
+        "count": 1,
+        "mean": 1289.0,
+        "median": 1289.0,
+        "std": null,
+        "min": 1289,
+        "max": 1289,
+        "sum": 1289
+      },
+      {
+        "order_id": 1288,
+        "count": 1,
+        "mean": 1288.0,
+        "median": 1288.0,
+        "std": null,
+        "min": 1288,
+        "max": 1288,
+        "sum": 1288
+      },
+      {
+        "order_id": 1287,
+        "count": 1,
+        "mean": 1287.0,
+        "median": 1287.0,
+        "std": null,
+        "min": 1287,
+        "max": 1287,
+        "sum": 1287
+      },
+      {
+        "order_id": 1286,
+        "count": 1,
+        "mean": 1286.0,
+        "median": 1286.0,
+        "std": null,
+        "min": 1286,
+        "max": 1286,
+        "sum": 1286
+      },
+      {
+        "order_id": 1285,
+        "count": 1,
+        "mean": 1285.0,
+        "median": 1285.0,
+        "std": null,
+        "min": 1285,
+        "max": 1285,
+        "sum": 1285
+      },
+      {
+        "order_id": 1284,
+        "count": 1,
+        "mean": 1284.0,
+        "median": 1284.0,
+        "std": null,
+        "min": 1284,
+        "max": 1284,
+        "sum": 1284
+      },
+      {
+        "order_id": 1283,
+        "count": 1,
+        "mean": 1283.0,
+        "median": 1283.0,
+        "std": null,
+        "min": 1283,
+        "max": 1283,
+        "sum": 1283
+      },
+      {
+        "order_id": 1282,
+        "count": 1,
+        "mean": 1282.0,
+        "median": 1282.0,
+        "std": null,
+        "min": 1282,
+        "max": 1282,
+        "sum": 1282
+      },
+      {
+        "order_id": 1281,
+        "count": 1,
+        "mean": 1281.0,
+        "median": 1281.0,
+        "std": null,
+        "min": 1281,
+        "max": 1281,
+        "sum": 1281
+      },
+      {
+        "order_id": 1280,
+        "count": 1,
+        "mean": 1280.0,
+        "median": 1280.0,
+        "std": null,
+        "min": 1280,
+        "max": 1280,
+        "sum": 1280
+      },
+      {
+        "order_id": 1279,
+        "count": 1,
+        "mean": 1279.0,
+        "median": 1279.0,
+        "std": null,
+        "min": 1279,
+        "max": 1279,
+        "sum": 1279
+      },
+      {
+        "order_id": 1278,
+        "count": 1,
+        "mean": 1278.0,
+        "median": 1278.0,
+        "std": null,
+        "min": 1278,
+        "max": 1278,
+        "sum": 1278
+      },
+      {
+        "order_id": 1277,
+        "count": 1,
+        "mean": 1277.0,
+        "median": 1277.0,
+        "std": null,
+        "min": 1277,
+        "max": 1277,
+        "sum": 1277
+      },
+      {
+        "order_id": 1276,
+        "count": 2,
+        "mean": 1276.0,
+        "median": 1276.0,
+        "std": 0.0,
+        "min": 1276,
+        "max": 1276,
+        "sum": 2552
+      },
+      {
+        "order_id": 1275,
+        "count": 1,
+        "mean": 1275.0,
+        "median": 1275.0,
+        "std": null,
+        "min": 1275,
+        "max": 1275,
+        "sum": 1275
+      },
+      {
+        "order_id": 1274,
+        "count": 1,
+        "mean": 1274.0,
+        "median": 1274.0,
+        "std": null,
+        "min": 1274,
+        "max": 1274,
+        "sum": 1274
+      },
+      {
+        "order_id": 1273,
+        "count": 1,
+        "mean": 1273.0,
+        "median": 1273.0,
+        "std": null,
+        "min": 1273,
+        "max": 1273,
+        "sum": 1273
+      },
+      {
+        "order_id": 1272,
+        "count": 1,
+        "mean": 1272.0,
+        "median": 1272.0,
+        "std": null,
+        "min": 1272,
+        "max": 1272,
+        "sum": 1272
+      },
+      {
+        "order_id": 1271,
+        "count": 1,
+        "mean": 1271.0,
+        "median": 1271.0,
+        "std": null,
+        "min": 1271,
+        "max": 1271,
+        "sum": 1271
+      },
+      {
+        "order_id": 1270,
+        "count": 1,
+        "mean": 1270.0,
+        "median": 1270.0,
+        "std": null,
+        "min": 1270,
+        "max": 1270,
+        "sum": 1270
+      },
+      {
+        "order_id": 1269,
+        "count": 1,
+        "mean": 1269.0,
+        "median": 1269.0,
+        "std": null,
+        "min": 1269,
+        "max": 1269,
+        "sum": 1269
+      },
+      {
+        "order_id": 1268,
+        "count": 1,
+        "mean": 1268.0,
+        "median": 1268.0,
+        "std": null,
+        "min": 1268,
+        "max": 1268,
+        "sum": 1268
+      },
+      {
+        "order_id": 1267,
+        "count": 1,
+        "mean": 1267.0,
+        "median": 1267.0,
+        "std": null,
+        "min": 1267,
+        "max": 1267,
+        "sum": 1267
+      },
+      {
+        "order_id": 1266,
+        "count": 1,
+        "mean": 1266.0,
+        "median": 1266.0,
+        "std": null,
+        "min": 1266,
+        "max": 1266,
+        "sum": 1266
+      },
+      {
+        "order_id": 1265,
+        "count": 1,
+        "mean": 1265.0,
+        "median": 1265.0,
+        "std": null,
+        "min": 1265,
+        "max": 1265,
+        "sum": 1265
+      },
+      {
+        "order_id": 1264,
+        "count": 1,
+        "mean": 1264.0,
+        "median": 1264.0,
+        "std": null,
+        "min": 1264,
+        "max": 1264,
+        "sum": 1264
+      },
+      {
+        "order_id": 1263,
+        "count": 1,
+        "mean": 1263.0,
+        "median": 1263.0,
+        "std": null,
+        "min": 1263,
+        "max": 1263,
+        "sum": 1263
+      },
+      {
+        "order_id": 1262,
+        "count": 1,
+        "mean": 1262.0,
+        "median": 1262.0,
+        "std": null,
+        "min": 1262,
+        "max": 1262,
+        "sum": 1262
+      },
+      {
+        "order_id": 1261,
+        "count": 1,
+        "mean": 1261.0,
+        "median": 1261.0,
+        "std": null,
+        "min": 1261,
+        "max": 1261,
+        "sum": 1261
+      },
+      {
+        "order_id": 1260,
+        "count": 1,
+        "mean": 1260.0,
+        "median": 1260.0,
+        "std": null,
+        "min": 1260,
+        "max": 1260,
+        "sum": 1260
+      },
+      {
+        "order_id": 1259,
+        "count": 1,
+        "mean": 1259.0,
+        "median": 1259.0,
+        "std": null,
+        "min": 1259,
+        "max": 1259,
+        "sum": 1259
+      },
+      {
+        "order_id": 1258,
+        "count": 1,
+        "mean": 1258.0,
+        "median": 1258.0,
+        "std": null,
+        "min": 1258,
+        "max": 1258,
+        "sum": 1258
+      },
+      {
+        "order_id": 1257,
+        "count": 1,
+        "mean": 1257.0,
+        "median": 1257.0,
+        "std": null,
+        "min": 1257,
+        "max": 1257,
+        "sum": 1257
+      },
+      {
+        "order_id": 1256,
+        "count": 1,
+        "mean": 1256.0,
+        "median": 1256.0,
+        "std": null,
+        "min": 1256,
+        "max": 1256,
+        "sum": 1256
+      },
+      {
+        "order_id": 1255,
+        "count": 1,
+        "mean": 1255.0,
+        "median": 1255.0,
+        "std": null,
+        "min": 1255,
+        "max": 1255,
+        "sum": 1255
+      },
+      {
+        "order_id": 1254,
+        "count": 1,
+        "mean": 1254.0,
+        "median": 1254.0,
+        "std": null,
+        "min": 1254,
+        "max": 1254,
+        "sum": 1254
+      },
+      {
+        "order_id": 1253,
+        "count": 1,
+        "mean": 1253.0,
+        "median": 1253.0,
+        "std": null,
+        "min": 1253,
+        "max": 1253,
+        "sum": 1253
+      },
+      {
+        "order_id": 1252,
+        "count": 1,
+        "mean": 1252.0,
+        "median": 1252.0,
+        "std": null,
+        "min": 1252,
+        "max": 1252,
+        "sum": 1252
+      },
+      {
+        "order_id": 1251,
+        "count": 1,
+        "mean": 1251.0,
+        "median": 1251.0,
+        "std": null,
+        "min": 1251,
+        "max": 1251,
+        "sum": 1251
+      },
+      {
+        "order_id": 1250,
+        "count": 1,
+        "mean": 1250.0,
+        "median": 1250.0,
+        "std": null,
+        "min": 1250,
+        "max": 1250,
+        "sum": 1250
+      },
+      {
+        "order_id": 1249,
+        "count": 1,
+        "mean": 1249.0,
+        "median": 1249.0,
+        "std": null,
+        "min": 1249,
+        "max": 1249,
+        "sum": 1249
+      },
+      {
+        "order_id": 1248,
+        "count": 1,
+        "mean": 1248.0,
+        "median": 1248.0,
+        "std": null,
+        "min": 1248,
+        "max": 1248,
+        "sum": 1248
+      },
+      {
+        "order_id": 1247,
+        "count": 1,
+        "mean": 1247.0,
+        "median": 1247.0,
+        "std": null,
+        "min": 1247,
+        "max": 1247,
+        "sum": 1247
+      },
+      {
+        "order_id": 1246,
+        "count": 1,
+        "mean": 1246.0,
+        "median": 1246.0,
+        "std": null,
+        "min": 1246,
+        "max": 1246,
+        "sum": 1246
+      },
+      {
+        "order_id": 1245,
+        "count": 1,
+        "mean": 1245.0,
+        "median": 1245.0,
+        "std": null,
+        "min": 1245,
+        "max": 1245,
+        "sum": 1245
+      },
+      {
+        "order_id": 1244,
+        "count": 1,
+        "mean": 1244.0,
+        "median": 1244.0,
+        "std": null,
+        "min": 1244,
+        "max": 1244,
+        "sum": 1244
+      },
+      {
+        "order_id": 1243,
+        "count": 2,
+        "mean": 1243.0,
+        "median": 1243.0,
+        "std": 0.0,
+        "min": 1243,
+        "max": 1243,
+        "sum": 2486
+      },
+      {
+        "order_id": 1242,
+        "count": 1,
+        "mean": 1242.0,
+        "median": 1242.0,
+        "std": null,
+        "min": 1242,
+        "max": 1242,
+        "sum": 1242
+      },
+      {
+        "order_id": 1241,
+        "count": 1,
+        "mean": 1241.0,
+        "median": 1241.0,
+        "std": null,
+        "min": 1241,
+        "max": 1241,
+        "sum": 1241
+      },
+      {
+        "order_id": 1240,
+        "count": 1,
+        "mean": 1240.0,
+        "median": 1240.0,
+        "std": null,
+        "min": 1240,
+        "max": 1240,
+        "sum": 1240
+      },
+      {
+        "order_id": 1239,
+        "count": 1,
+        "mean": 1239.0,
+        "median": 1239.0,
+        "std": null,
+        "min": 1239,
+        "max": 1239,
+        "sum": 1239
+      },
+      {
+        "order_id": 1238,
+        "count": 1,
+        "mean": 1238.0,
+        "median": 1238.0,
+        "std": null,
+        "min": 1238,
+        "max": 1238,
+        "sum": 1238
+      },
+      {
+        "order_id": 1237,
+        "count": 1,
+        "mean": 1237.0,
+        "median": 1237.0,
+        "std": null,
+        "min": 1237,
+        "max": 1237,
+        "sum": 1237
+      },
+      {
+        "order_id": 1236,
+        "count": 1,
+        "mean": 1236.0,
+        "median": 1236.0,
+        "std": null,
+        "min": 1236,
+        "max": 1236,
+        "sum": 1236
+      },
+      {
+        "order_id": 1235,
+        "count": 1,
+        "mean": 1235.0,
+        "median": 1235.0,
+        "std": null,
+        "min": 1235,
+        "max": 1235,
+        "sum": 1235
+      },
+      {
+        "order_id": 1234,
+        "count": 1,
+        "mean": 1234.0,
+        "median": 1234.0,
+        "std": null,
+        "min": 1234,
+        "max": 1234,
+        "sum": 1234
+      },
+      {
+        "order_id": 1233,
+        "count": 1,
+        "mean": 1233.0,
+        "median": 1233.0,
+        "std": null,
+        "min": 1233,
+        "max": 1233,
+        "sum": 1233
+      },
+      {
+        "order_id": 1232,
+        "count": 1,
+        "mean": 1232.0,
+        "median": 1232.0,
+        "std": null,
+        "min": 1232,
+        "max": 1232,
+        "sum": 1232
+      },
+      {
+        "order_id": 1231,
+        "count": 1,
+        "mean": 1231.0,
+        "median": 1231.0,
+        "std": null,
+        "min": 1231,
+        "max": 1231,
+        "sum": 1231
+      },
+      {
+        "order_id": 1230,
+        "count": 1,
+        "mean": 1230.0,
+        "median": 1230.0,
+        "std": null,
+        "min": 1230,
+        "max": 1230,
+        "sum": 1230
+      },
+      {
+        "order_id": 1229,
+        "count": 1,
+        "mean": 1229.0,
+        "median": 1229.0,
+        "std": null,
+        "min": 1229,
+        "max": 1229,
+        "sum": 1229
+      },
+      {
+        "order_id": 1228,
+        "count": 1,
+        "mean": 1228.0,
+        "median": 1228.0,
+        "std": null,
+        "min": 1228,
+        "max": 1228,
+        "sum": 1228
+      },
+      {
+        "order_id": 1227,
+        "count": 1,
+        "mean": 1227.0,
+        "median": 1227.0,
+        "std": null,
+        "min": 1227,
+        "max": 1227,
+        "sum": 1227
+      },
+      {
+        "order_id": 1226,
+        "count": 1,
+        "mean": 1226.0,
+        "median": 1226.0,
+        "std": null,
+        "min": 1226,
+        "max": 1226,
+        "sum": 1226
+      },
+      {
+        "order_id": 1225,
+        "count": 1,
+        "mean": 1225.0,
+        "median": 1225.0,
+        "std": null,
+        "min": 1225,
+        "max": 1225,
+        "sum": 1225
+      },
+      {
+        "order_id": 1224,
+        "count": 1,
+        "mean": 1224.0,
+        "median": 1224.0,
+        "std": null,
+        "min": 1224,
+        "max": 1224,
+        "sum": 1224
+      },
+      {
+        "order_id": 1223,
+        "count": 1,
+        "mean": 1223.0,
+        "median": 1223.0,
+        "std": null,
+        "min": 1223,
+        "max": 1223,
+        "sum": 1223
+      },
+      {
+        "order_id": 1222,
+        "count": 1,
+        "mean": 1222.0,
+        "median": 1222.0,
+        "std": null,
+        "min": 1222,
+        "max": 1222,
+        "sum": 1222
+      },
+      {
+        "order_id": 1221,
+        "count": 1,
+        "mean": 1221.0,
+        "median": 1221.0,
+        "std": null,
+        "min": 1221,
+        "max": 1221,
+        "sum": 1221
+      },
+      {
+        "order_id": 1220,
+        "count": 1,
+        "mean": 1220.0,
+        "median": 1220.0,
+        "std": null,
+        "min": 1220,
+        "max": 1220,
+        "sum": 1220
+      },
+      {
+        "order_id": 1219,
+        "count": 1,
+        "mean": 1219.0,
+        "median": 1219.0,
+        "std": null,
+        "min": 1219,
+        "max": 1219,
+        "sum": 1219
+      },
+      {
+        "order_id": 1218,
+        "count": 1,
+        "mean": 1218.0,
+        "median": 1218.0,
+        "std": null,
+        "min": 1218,
+        "max": 1218,
+        "sum": 1218
+      },
+      {
+        "order_id": 1217,
+        "count": 1,
+        "mean": 1217.0,
+        "median": 1217.0,
+        "std": null,
+        "min": 1217,
+        "max": 1217,
+        "sum": 1217
+      },
+      {
+        "order_id": 1216,
+        "count": 1,
+        "mean": 1216.0,
+        "median": 1216.0,
+        "std": null,
+        "min": 1216,
+        "max": 1216,
+        "sum": 1216
+      },
+      {
+        "order_id": 1215,
+        "count": 1,
+        "mean": 1215.0,
+        "median": 1215.0,
+        "std": null,
+        "min": 1215,
+        "max": 1215,
+        "sum": 1215
+      },
+      {
+        "order_id": 1214,
+        "count": 2,
+        "mean": 1214.0,
+        "median": 1214.0,
+        "std": 0.0,
+        "min": 1214,
+        "max": 1214,
+        "sum": 2428
+      },
+      {
+        "order_id": 1213,
+        "count": 1,
+        "mean": 1213.0,
+        "median": 1213.0,
+        "std": null,
+        "min": 1213,
+        "max": 1213,
+        "sum": 1213
+      },
+      {
+        "order_id": 1212,
+        "count": 1,
+        "mean": 1212.0,
+        "median": 1212.0,
+        "std": null,
+        "min": 1212,
+        "max": 1212,
+        "sum": 1212
+      },
+      {
+        "order_id": 1211,
+        "count": 1,
+        "mean": 1211.0,
+        "median": 1211.0,
+        "std": null,
+        "min": 1211,
+        "max": 1211,
+        "sum": 1211
+      },
+      {
+        "order_id": 1210,
+        "count": 1,
+        "mean": 1210.0,
+        "median": 1210.0,
+        "std": null,
+        "min": 1210,
+        "max": 1210,
+        "sum": 1210
+      },
+      {
+        "order_id": 1209,
+        "count": 1,
+        "mean": 1209.0,
+        "median": 1209.0,
+        "std": null,
+        "min": 1209,
+        "max": 1209,
+        "sum": 1209
+      },
+      {
+        "order_id": 1208,
+        "count": 1,
+        "mean": 1208.0,
+        "median": 1208.0,
+        "std": null,
+        "min": 1208,
+        "max": 1208,
+        "sum": 1208
+      },
+      {
+        "order_id": 1207,
+        "count": 1,
+        "mean": 1207.0,
+        "median": 1207.0,
+        "std": null,
+        "min": 1207,
+        "max": 1207,
+        "sum": 1207
+      },
+      {
+        "order_id": 1206,
+        "count": 1,
+        "mean": 1206.0,
+        "median": 1206.0,
+        "std": null,
+        "min": 1206,
+        "max": 1206,
+        "sum": 1206
+      },
+      {
+        "order_id": 1205,
+        "count": 1,
+        "mean": 1205.0,
+        "median": 1205.0,
+        "std": null,
+        "min": 1205,
+        "max": 1205,
+        "sum": 1205
+      },
+      {
+        "order_id": 1204,
+        "count": 1,
+        "mean": 1204.0,
+        "median": 1204.0,
+        "std": null,
+        "min": 1204,
+        "max": 1204,
+        "sum": 1204
+      },
+      {
+        "order_id": 1203,
+        "count": 1,
+        "mean": 1203.0,
+        "median": 1203.0,
+        "std": null,
+        "min": 1203,
+        "max": 1203,
+        "sum": 1203
+      },
+      {
+        "order_id": 1202,
+        "count": 1,
+        "mean": 1202.0,
+        "median": 1202.0,
+        "std": null,
+        "min": 1202,
+        "max": 1202,
+        "sum": 1202
+      },
+      {
+        "order_id": 1201,
+        "count": 1,
+        "mean": 1201.0,
+        "median": 1201.0,
+        "std": null,
+        "min": 1201,
+        "max": 1201,
+        "sum": 1201
+      },
+      {
+        "order_id": 1200,
+        "count": 1,
+        "mean": 1200.0,
+        "median": 1200.0,
+        "std": null,
+        "min": 1200,
+        "max": 1200,
+        "sum": 1200
+      },
+      {
+        "order_id": 1199,
+        "count": 1,
+        "mean": 1199.0,
+        "median": 1199.0,
+        "std": null,
+        "min": 1199,
+        "max": 1199,
+        "sum": 1199
+      },
+      {
+        "order_id": 1198,
+        "count": 1,
+        "mean": 1198.0,
+        "median": 1198.0,
+        "std": null,
+        "min": 1198,
+        "max": 1198,
+        "sum": 1198
+      },
+      {
+        "order_id": 1197,
+        "count": 1,
+        "mean": 1197.0,
+        "median": 1197.0,
+        "std": null,
+        "min": 1197,
+        "max": 1197,
+        "sum": 1197
+      },
+      {
+        "order_id": 1196,
+        "count": 1,
+        "mean": 1196.0,
+        "median": 1196.0,
+        "std": null,
+        "min": 1196,
+        "max": 1196,
+        "sum": 1196
+      },
+      {
+        "order_id": 1195,
+        "count": 1,
+        "mean": 1195.0,
+        "median": 1195.0,
+        "std": null,
+        "min": 1195,
+        "max": 1195,
+        "sum": 1195
+      },
+      {
+        "order_id": 1194,
+        "count": 1,
+        "mean": 1194.0,
+        "median": 1194.0,
+        "std": null,
+        "min": 1194,
+        "max": 1194,
+        "sum": 1194
+      },
+      {
+        "order_id": 1193,
+        "count": 1,
+        "mean": 1193.0,
+        "median": 1193.0,
+        "std": null,
+        "min": 1193,
+        "max": 1193,
+        "sum": 1193
+      },
+      {
+        "order_id": 1192,
+        "count": 1,
+        "mean": 1192.0,
+        "median": 1192.0,
+        "std": null,
+        "min": 1192,
+        "max": 1192,
+        "sum": 1192
+      },
+      {
+        "order_id": 1191,
+        "count": 1,
+        "mean": 1191.0,
+        "median": 1191.0,
+        "std": null,
+        "min": 1191,
+        "max": 1191,
+        "sum": 1191
+      },
+      {
+        "order_id": 1190,
+        "count": 2,
+        "mean": 1190.0,
+        "median": 1190.0,
+        "std": 0.0,
+        "min": 1190,
+        "max": 1190,
+        "sum": 2380
+      },
+      {
+        "order_id": 1189,
+        "count": 1,
+        "mean": 1189.0,
+        "median": 1189.0,
+        "std": null,
+        "min": 1189,
+        "max": 1189,
+        "sum": 1189
+      },
+      {
+        "order_id": 1188,
+        "count": 1,
+        "mean": 1188.0,
+        "median": 1188.0,
+        "std": null,
+        "min": 1188,
+        "max": 1188,
+        "sum": 1188
+      },
+      {
+        "order_id": 1187,
+        "count": 1,
+        "mean": 1187.0,
+        "median": 1187.0,
+        "std": null,
+        "min": 1187,
+        "max": 1187,
+        "sum": 1187
+      },
+      {
+        "order_id": 1186,
+        "count": 2,
+        "mean": 1186.0,
+        "median": 1186.0,
+        "std": 0.0,
+        "min": 1186,
+        "max": 1186,
+        "sum": 2372
+      },
+      {
+        "order_id": 1185,
+        "count": 1,
+        "mean": 1185.0,
+        "median": 1185.0,
+        "std": null,
+        "min": 1185,
+        "max": 1185,
+        "sum": 1185
+      },
+      {
+        "order_id": 1184,
+        "count": 1,
+        "mean": 1184.0,
+        "median": 1184.0,
+        "std": null,
+        "min": 1184,
+        "max": 1184,
+        "sum": 1184
+      },
+      {
+        "order_id": 1183,
+        "count": 1,
+        "mean": 1183.0,
+        "median": 1183.0,
+        "std": null,
+        "min": 1183,
+        "max": 1183,
+        "sum": 1183
+      },
+      {
+        "order_id": 1182,
+        "count": 1,
+        "mean": 1182.0,
+        "median": 1182.0,
+        "std": null,
+        "min": 1182,
+        "max": 1182,
+        "sum": 1182
+      },
+      {
+        "order_id": 1181,
+        "count": 1,
+        "mean": 1181.0,
+        "median": 1181.0,
+        "std": null,
+        "min": 1181,
+        "max": 1181,
+        "sum": 1181
+      },
+      {
+        "order_id": 1180,
+        "count": 1,
+        "mean": 1180.0,
+        "median": 1180.0,
+        "std": null,
+        "min": 1180,
+        "max": 1180,
+        "sum": 1180
+      },
+      {
+        "order_id": 1179,
+        "count": 1,
+        "mean": 1179.0,
+        "median": 1179.0,
+        "std": null,
+        "min": 1179,
+        "max": 1179,
+        "sum": 1179
+      },
+      {
+        "order_id": 1178,
+        "count": 1,
+        "mean": 1178.0,
+        "median": 1178.0,
+        "std": null,
+        "min": 1178,
+        "max": 1178,
+        "sum": 1178
+      },
+      {
+        "order_id": 1177,
+        "count": 2,
+        "mean": 1177.0,
+        "median": 1177.0,
+        "std": 0.0,
+        "min": 1177,
+        "max": 1177,
+        "sum": 2354
+      },
+      {
+        "order_id": 1176,
+        "count": 1,
+        "mean": 1176.0,
+        "median": 1176.0,
+        "std": null,
+        "min": 1176,
+        "max": 1176,
+        "sum": 1176
+      },
+      {
+        "order_id": 1175,
+        "count": 1,
+        "mean": 1175.0,
+        "median": 1175.0,
+        "std": null,
+        "min": 1175,
+        "max": 1175,
+        "sum": 1175
+      },
+      {
+        "order_id": 1174,
+        "count": 1,
+        "mean": 1174.0,
+        "median": 1174.0,
+        "std": null,
+        "min": 1174,
+        "max": 1174,
+        "sum": 1174
+      },
+      {
+        "order_id": 1173,
+        "count": 1,
+        "mean": 1173.0,
+        "median": 1173.0,
+        "std": null,
+        "min": 1173,
+        "max": 1173,
+        "sum": 1173
+      },
+      {
+        "order_id": 1172,
+        "count": 1,
+        "mean": 1172.0,
+        "median": 1172.0,
+        "std": null,
+        "min": 1172,
+        "max": 1172,
+        "sum": 1172
+      },
+      {
+        "order_id": 1171,
+        "count": 1,
+        "mean": 1171.0,
+        "median": 1171.0,
+        "std": null,
+        "min": 1171,
+        "max": 1171,
+        "sum": 1171
+      },
+      {
+        "order_id": 1170,
+        "count": 1,
+        "mean": 1170.0,
+        "median": 1170.0,
+        "std": null,
+        "min": 1170,
+        "max": 1170,
+        "sum": 1170
+      },
+      {
+        "order_id": 1169,
+        "count": 1,
+        "mean": 1169.0,
+        "median": 1169.0,
+        "std": null,
+        "min": 1169,
+        "max": 1169,
+        "sum": 1169
+      },
+      {
+        "order_id": 1168,
+        "count": 1,
+        "mean": 1168.0,
+        "median": 1168.0,
+        "std": null,
+        "min": 1168,
+        "max": 1168,
+        "sum": 1168
+      },
+      {
+        "order_id": 1167,
+        "count": 1,
+        "mean": 1167.0,
+        "median": 1167.0,
+        "std": null,
+        "min": 1167,
+        "max": 1167,
+        "sum": 1167
+      },
+      {
+        "order_id": 1166,
+        "count": 1,
+        "mean": 1166.0,
+        "median": 1166.0,
+        "std": null,
+        "min": 1166,
+        "max": 1166,
+        "sum": 1166
+      },
+      {
+        "order_id": 1165,
+        "count": 1,
+        "mean": 1165.0,
+        "median": 1165.0,
+        "std": null,
+        "min": 1165,
+        "max": 1165,
+        "sum": 1165
+      },
+      {
+        "order_id": 1164,
+        "count": 1,
+        "mean": 1164.0,
+        "median": 1164.0,
+        "std": null,
+        "min": 1164,
+        "max": 1164,
+        "sum": 1164
+      },
+      {
+        "order_id": 1163,
+        "count": 1,
+        "mean": 1163.0,
+        "median": 1163.0,
+        "std": null,
+        "min": 1163,
+        "max": 1163,
+        "sum": 1163
+      },
+      {
+        "order_id": 1162,
+        "count": 1,
+        "mean": 1162.0,
+        "median": 1162.0,
+        "std": null,
+        "min": 1162,
+        "max": 1162,
+        "sum": 1162
+      },
+      {
+        "order_id": 1161,
+        "count": 1,
+        "mean": 1161.0,
+        "median": 1161.0,
+        "std": null,
+        "min": 1161,
+        "max": 1161,
+        "sum": 1161
+      },
+      {
+        "order_id": 1160,
+        "count": 1,
+        "mean": 1160.0,
+        "median": 1160.0,
+        "std": null,
+        "min": 1160,
+        "max": 1160,
+        "sum": 1160
+      },
+      {
+        "order_id": 1159,
+        "count": 1,
+        "mean": 1159.0,
+        "median": 1159.0,
+        "std": null,
+        "min": 1159,
+        "max": 1159,
+        "sum": 1159
+      },
+      {
+        "order_id": 1158,
+        "count": 1,
+        "mean": 1158.0,
+        "median": 1158.0,
+        "std": null,
+        "min": 1158,
+        "max": 1158,
+        "sum": 1158
+      },
+      {
+        "order_id": 1157,
+        "count": 1,
+        "mean": 1157.0,
+        "median": 1157.0,
+        "std": null,
+        "min": 1157,
+        "max": 1157,
+        "sum": 1157
+      },
+      {
+        "order_id": 1156,
+        "count": 1,
+        "mean": 1156.0,
+        "median": 1156.0,
+        "std": null,
+        "min": 1156,
+        "max": 1156,
+        "sum": 1156
+      },
+      {
+        "order_id": 1155,
+        "count": 1,
+        "mean": 1155.0,
+        "median": 1155.0,
+        "std": null,
+        "min": 1155,
+        "max": 1155,
+        "sum": 1155
+      },
+      {
+        "order_id": 1154,
+        "count": 1,
+        "mean": 1154.0,
+        "median": 1154.0,
+        "std": null,
+        "min": 1154,
+        "max": 1154,
+        "sum": 1154
+      },
+      {
+        "order_id": 1153,
+        "count": 1,
+        "mean": 1153.0,
+        "median": 1153.0,
+        "std": null,
+        "min": 1153,
+        "max": 1153,
+        "sum": 1153
+      },
+      {
+        "order_id": 1152,
+        "count": 1,
+        "mean": 1152.0,
+        "median": 1152.0,
+        "std": null,
+        "min": 1152,
+        "max": 1152,
+        "sum": 1152
+      },
+      {
+        "order_id": 1151,
+        "count": 1,
+        "mean": 1151.0,
+        "median": 1151.0,
+        "std": null,
+        "min": 1151,
+        "max": 1151,
+        "sum": 1151
+      },
+      {
+        "order_id": 1150,
+        "count": 1,
+        "mean": 1150.0,
+        "median": 1150.0,
+        "std": null,
+        "min": 1150,
+        "max": 1150,
+        "sum": 1150
+      },
+      {
+        "order_id": 1149,
+        "count": 1,
+        "mean": 1149.0,
+        "median": 1149.0,
+        "std": null,
+        "min": 1149,
+        "max": 1149,
+        "sum": 1149
+      },
+      {
+        "order_id": 1148,
+        "count": 1,
+        "mean": 1148.0,
+        "median": 1148.0,
+        "std": null,
+        "min": 1148,
+        "max": 1148,
+        "sum": 1148
+      },
+      {
+        "order_id": 1147,
+        "count": 1,
+        "mean": 1147.0,
+        "median": 1147.0,
+        "std": null,
+        "min": 1147,
+        "max": 1147,
+        "sum": 1147
+      },
+      {
+        "order_id": 1146,
+        "count": 1,
+        "mean": 1146.0,
+        "median": 1146.0,
+        "std": null,
+        "min": 1146,
+        "max": 1146,
+        "sum": 1146
+      },
+      {
+        "order_id": 1145,
+        "count": 1,
+        "mean": 1145.0,
+        "median": 1145.0,
+        "std": null,
+        "min": 1145,
+        "max": 1145,
+        "sum": 1145
+      },
+      {
+        "order_id": 1144,
+        "count": 1,
+        "mean": 1144.0,
+        "median": 1144.0,
+        "std": null,
+        "min": 1144,
+        "max": 1144,
+        "sum": 1144
+      },
+      {
+        "order_id": 1143,
+        "count": 1,
+        "mean": 1143.0,
+        "median": 1143.0,
+        "std": null,
+        "min": 1143,
+        "max": 1143,
+        "sum": 1143
+      },
+      {
+        "order_id": 1142,
+        "count": 1,
+        "mean": 1142.0,
+        "median": 1142.0,
+        "std": null,
+        "min": 1142,
+        "max": 1142,
+        "sum": 1142
+      },
+      {
+        "order_id": 1141,
+        "count": 1,
+        "mean": 1141.0,
+        "median": 1141.0,
+        "std": null,
+        "min": 1141,
+        "max": 1141,
+        "sum": 1141
+      },
+      {
+        "order_id": 1140,
+        "count": 1,
+        "mean": 1140.0,
+        "median": 1140.0,
+        "std": null,
+        "min": 1140,
+        "max": 1140,
+        "sum": 1140
+      },
+      {
+        "order_id": 1139,
+        "count": 1,
+        "mean": 1139.0,
+        "median": 1139.0,
+        "std": null,
+        "min": 1139,
+        "max": 1139,
+        "sum": 1139
+      },
+      {
+        "order_id": 1138,
+        "count": 1,
+        "mean": 1138.0,
+        "median": 1138.0,
+        "std": null,
+        "min": 1138,
+        "max": 1138,
+        "sum": 1138
+      },
+      {
+        "order_id": 1137,
+        "count": 1,
+        "mean": 1137.0,
+        "median": 1137.0,
+        "std": null,
+        "min": 1137,
+        "max": 1137,
+        "sum": 1137
+      },
+      {
+        "order_id": 1136,
+        "count": 1,
+        "mean": 1136.0,
+        "median": 1136.0,
+        "std": null,
+        "min": 1136,
+        "max": 1136,
+        "sum": 1136
+      },
+      {
+        "order_id": 1135,
+        "count": 1,
+        "mean": 1135.0,
+        "median": 1135.0,
+        "std": null,
+        "min": 1135,
+        "max": 1135,
+        "sum": 1135
+      },
+      {
+        "order_id": 1134,
+        "count": 1,
+        "mean": 1134.0,
+        "median": 1134.0,
+        "std": null,
+        "min": 1134,
+        "max": 1134,
+        "sum": 1134
+      },
+      {
+        "order_id": 1133,
+        "count": 1,
+        "mean": 1133.0,
+        "median": 1133.0,
+        "std": null,
+        "min": 1133,
+        "max": 1133,
+        "sum": 1133
+      },
+      {
+        "order_id": 1132,
+        "count": 1,
+        "mean": 1132.0,
+        "median": 1132.0,
+        "std": null,
+        "min": 1132,
+        "max": 1132,
+        "sum": 1132
+      },
+      {
+        "order_id": 1131,
+        "count": 1,
+        "mean": 1131.0,
+        "median": 1131.0,
+        "std": null,
+        "min": 1131,
+        "max": 1131,
+        "sum": 1131
+      },
+      {
+        "order_id": 1130,
+        "count": 1,
+        "mean": 1130.0,
+        "median": 1130.0,
+        "std": null,
+        "min": 1130,
+        "max": 1130,
+        "sum": 1130
+      },
+      {
+        "order_id": 1129,
+        "count": 1,
+        "mean": 1129.0,
+        "median": 1129.0,
+        "std": null,
+        "min": 1129,
+        "max": 1129,
+        "sum": 1129
+      },
+      {
+        "order_id": 1128,
+        "count": 2,
+        "mean": 1128.0,
+        "median": 1128.0,
+        "std": 0.0,
+        "min": 1128,
+        "max": 1128,
+        "sum": 2256
+      },
+      {
+        "order_id": 1127,
+        "count": 1,
+        "mean": 1127.0,
+        "median": 1127.0,
+        "std": null,
+        "min": 1127,
+        "max": 1127,
+        "sum": 1127
+      },
+      {
+        "order_id": 1126,
+        "count": 1,
+        "mean": 1126.0,
+        "median": 1126.0,
+        "std": null,
+        "min": 1126,
+        "max": 1126,
+        "sum": 1126
+      },
+      {
+        "order_id": 1125,
+        "count": 1,
+        "mean": 1125.0,
+        "median": 1125.0,
+        "std": null,
+        "min": 1125,
+        "max": 1125,
+        "sum": 1125
+      },
+      {
+        "order_id": 1124,
+        "count": 2,
+        "mean": 1124.0,
+        "median": 1124.0,
+        "std": 0.0,
+        "min": 1124,
+        "max": 1124,
+        "sum": 2248
+      },
+      {
+        "order_id": 1123,
+        "count": 1,
+        "mean": 1123.0,
+        "median": 1123.0,
+        "std": null,
+        "min": 1123,
+        "max": 1123,
+        "sum": 1123
+      },
+      {
+        "order_id": 1122,
+        "count": 1,
+        "mean": 1122.0,
+        "median": 1122.0,
+        "std": null,
+        "min": 1122,
+        "max": 1122,
+        "sum": 1122
+      },
+      {
+        "order_id": 1121,
+        "count": 1,
+        "mean": 1121.0,
+        "median": 1121.0,
+        "std": null,
+        "min": 1121,
+        "max": 1121,
+        "sum": 1121
+      },
+      {
+        "order_id": 1120,
+        "count": 1,
+        "mean": 1120.0,
+        "median": 1120.0,
+        "std": null,
+        "min": 1120,
+        "max": 1120,
+        "sum": 1120
+      },
+      {
+        "order_id": 1119,
+        "count": 1,
+        "mean": 1119.0,
+        "median": 1119.0,
+        "std": null,
+        "min": 1119,
+        "max": 1119,
+        "sum": 1119
+      },
+      {
+        "order_id": 1118,
+        "count": 1,
+        "mean": 1118.0,
+        "median": 1118.0,
+        "std": null,
+        "min": 1118,
+        "max": 1118,
+        "sum": 1118
+      },
+      {
+        "order_id": 1117,
+        "count": 1,
+        "mean": 1117.0,
+        "median": 1117.0,
+        "std": null,
+        "min": 1117,
+        "max": 1117,
+        "sum": 1117
+      },
+      {
+        "order_id": 1116,
+        "count": 1,
+        "mean": 1116.0,
+        "median": 1116.0,
+        "std": null,
+        "min": 1116,
+        "max": 1116,
+        "sum": 1116
+      },
+      {
+        "order_id": 1115,
+        "count": 1,
+        "mean": 1115.0,
+        "median": 1115.0,
+        "std": null,
+        "min": 1115,
+        "max": 1115,
+        "sum": 1115
+      },
+      {
+        "order_id": 1114,
+        "count": 1,
+        "mean": 1114.0,
+        "median": 1114.0,
+        "std": null,
+        "min": 1114,
+        "max": 1114,
+        "sum": 1114
+      },
+      {
+        "order_id": 1113,
+        "count": 1,
+        "mean": 1113.0,
+        "median": 1113.0,
+        "std": null,
+        "min": 1113,
+        "max": 1113,
+        "sum": 1113
+      },
+      {
+        "order_id": 1112,
+        "count": 1,
+        "mean": 1112.0,
+        "median": 1112.0,
+        "std": null,
+        "min": 1112,
+        "max": 1112,
+        "sum": 1112
+      },
+      {
+        "order_id": 1111,
+        "count": 1,
+        "mean": 1111.0,
+        "median": 1111.0,
+        "std": null,
+        "min": 1111,
+        "max": 1111,
+        "sum": 1111
+      },
+      {
+        "order_id": 1110,
+        "count": 1,
+        "mean": 1110.0,
+        "median": 1110.0,
+        "std": null,
+        "min": 1110,
+        "max": 1110,
+        "sum": 1110
+      },
+      {
+        "order_id": 1109,
+        "count": 1,
+        "mean": 1109.0,
+        "median": 1109.0,
+        "std": null,
+        "min": 1109,
+        "max": 1109,
+        "sum": 1109
+      },
+      {
+        "order_id": 1108,
+        "count": 1,
+        "mean": 1108.0,
+        "median": 1108.0,
+        "std": null,
+        "min": 1108,
+        "max": 1108,
+        "sum": 1108
+      },
+      {
+        "order_id": 1107,
+        "count": 2,
+        "mean": 1107.0,
+        "median": 1107.0,
+        "std": 0.0,
+        "min": 1107,
+        "max": 1107,
+        "sum": 2214
+      },
+      {
+        "order_id": 1106,
+        "count": 1,
+        "mean": 1106.0,
+        "median": 1106.0,
+        "std": null,
+        "min": 1106,
+        "max": 1106,
+        "sum": 1106
+      },
+      {
+        "order_id": 1105,
+        "count": 1,
+        "mean": 1105.0,
+        "median": 1105.0,
+        "std": null,
+        "min": 1105,
+        "max": 1105,
+        "sum": 1105
+      },
+      {
+        "order_id": 1104,
+        "count": 1,
+        "mean": 1104.0,
+        "median": 1104.0,
+        "std": null,
+        "min": 1104,
+        "max": 1104,
+        "sum": 1104
+      },
+      {
+        "order_id": 1103,
+        "count": 1,
+        "mean": 1103.0,
+        "median": 1103.0,
+        "std": null,
+        "min": 1103,
+        "max": 1103,
+        "sum": 1103
+      },
+      {
+        "order_id": 1102,
+        "count": 1,
+        "mean": 1102.0,
+        "median": 1102.0,
+        "std": null,
+        "min": 1102,
+        "max": 1102,
+        "sum": 1102
+      },
+      {
+        "order_id": 1101,
+        "count": 1,
+        "mean": 1101.0,
+        "median": 1101.0,
+        "std": null,
+        "min": 1101,
+        "max": 1101,
+        "sum": 1101
+      },
+      {
+        "order_id": 1100,
+        "count": 1,
+        "mean": 1100.0,
+        "median": 1100.0,
+        "std": null,
+        "min": 1100,
+        "max": 1100,
+        "sum": 1100
+      },
+      {
+        "order_id": 1099,
+        "count": 1,
+        "mean": 1099.0,
+        "median": 1099.0,
+        "std": null,
+        "min": 1099,
+        "max": 1099,
+        "sum": 1099
+      },
+      {
+        "order_id": 1098,
+        "count": 1,
+        "mean": 1098.0,
+        "median": 1098.0,
+        "std": null,
+        "min": 1098,
+        "max": 1098,
+        "sum": 1098
+      },
+      {
+        "order_id": 1097,
+        "count": 1,
+        "mean": 1097.0,
+        "median": 1097.0,
+        "std": null,
+        "min": 1097,
+        "max": 1097,
+        "sum": 1097
+      },
+      {
+        "order_id": 1096,
+        "count": 1,
+        "mean": 1096.0,
+        "median": 1096.0,
+        "std": null,
+        "min": 1096,
+        "max": 1096,
+        "sum": 1096
+      },
+      {
+        "order_id": 1095,
+        "count": 1,
+        "mean": 1095.0,
+        "median": 1095.0,
+        "std": null,
+        "min": 1095,
+        "max": 1095,
+        "sum": 1095
+      },
+      {
+        "order_id": 1094,
+        "count": 1,
+        "mean": 1094.0,
+        "median": 1094.0,
+        "std": null,
+        "min": 1094,
+        "max": 1094,
+        "sum": 1094
+      },
+      {
+        "order_id": 1093,
+        "count": 1,
+        "mean": 1093.0,
+        "median": 1093.0,
+        "std": null,
+        "min": 1093,
+        "max": 1093,
+        "sum": 1093
+      },
+      {
+        "order_id": 1092,
+        "count": 1,
+        "mean": 1092.0,
+        "median": 1092.0,
+        "std": null,
+        "min": 1092,
+        "max": 1092,
+        "sum": 1092
+      },
+      {
+        "order_id": 1091,
+        "count": 1,
+        "mean": 1091.0,
+        "median": 1091.0,
+        "std": null,
+        "min": 1091,
+        "max": 1091,
+        "sum": 1091
+      },
+      {
+        "order_id": 1090,
+        "count": 1,
+        "mean": 1090.0,
+        "median": 1090.0,
+        "std": null,
+        "min": 1090,
+        "max": 1090,
+        "sum": 1090
+      },
+      {
+        "order_id": 1089,
+        "count": 1,
+        "mean": 1089.0,
+        "median": 1089.0,
+        "std": null,
+        "min": 1089,
+        "max": 1089,
+        "sum": 1089
+      },
+      {
+        "order_id": 1088,
+        "count": 1,
+        "mean": 1088.0,
+        "median": 1088.0,
+        "std": null,
+        "min": 1088,
+        "max": 1088,
+        "sum": 1088
+      },
+      {
+        "order_id": 1087,
+        "count": 1,
+        "mean": 1087.0,
+        "median": 1087.0,
+        "std": null,
+        "min": 1087,
+        "max": 1087,
+        "sum": 1087
+      },
+      {
+        "order_id": 1086,
+        "count": 1,
+        "mean": 1086.0,
+        "median": 1086.0,
+        "std": null,
+        "min": 1086,
+        "max": 1086,
+        "sum": 1086
+      },
+      {
+        "order_id": 1085,
+        "count": 1,
+        "mean": 1085.0,
+        "median": 1085.0,
+        "std": null,
+        "min": 1085,
+        "max": 1085,
+        "sum": 1085
+      },
+      {
+        "order_id": 1084,
+        "count": 1,
+        "mean": 1084.0,
+        "median": 1084.0,
+        "std": null,
+        "min": 1084,
+        "max": 1084,
+        "sum": 1084
+      },
+      {
+        "order_id": 1083,
+        "count": 1,
+        "mean": 1083.0,
+        "median": 1083.0,
+        "std": null,
+        "min": 1083,
+        "max": 1083,
+        "sum": 1083
+      },
+      {
+        "order_id": 1082,
+        "count": 1,
+        "mean": 1082.0,
+        "median": 1082.0,
+        "std": null,
+        "min": 1082,
+        "max": 1082,
+        "sum": 1082
+      },
+      {
+        "order_id": 1081,
+        "count": 1,
+        "mean": 1081.0,
+        "median": 1081.0,
+        "std": null,
+        "min": 1081,
+        "max": 1081,
+        "sum": 1081
+      },
+      {
+        "order_id": 1080,
+        "count": 1,
+        "mean": 1080.0,
+        "median": 1080.0,
+        "std": null,
+        "min": 1080,
+        "max": 1080,
+        "sum": 1080
+      },
+      {
+        "order_id": 1079,
+        "count": 1,
+        "mean": 1079.0,
+        "median": 1079.0,
+        "std": null,
+        "min": 1079,
+        "max": 1079,
+        "sum": 1079
+      },
+      {
+        "order_id": 1078,
+        "count": 1,
+        "mean": 1078.0,
+        "median": 1078.0,
+        "std": null,
+        "min": 1078,
+        "max": 1078,
+        "sum": 1078
+      },
+      {
+        "order_id": 1077,
+        "count": 1,
+        "mean": 1077.0,
+        "median": 1077.0,
+        "std": null,
+        "min": 1077,
+        "max": 1077,
+        "sum": 1077
+      },
+      {
+        "order_id": 1076,
+        "count": 1,
+        "mean": 1076.0,
+        "median": 1076.0,
+        "std": null,
+        "min": 1076,
+        "max": 1076,
+        "sum": 1076
+      },
+      {
+        "order_id": 1075,
+        "count": 1,
+        "mean": 1075.0,
+        "median": 1075.0,
+        "std": null,
+        "min": 1075,
+        "max": 1075,
+        "sum": 1075
+      },
+      {
+        "order_id": 1074,
+        "count": 2,
+        "mean": 1074.0,
+        "median": 1074.0,
+        "std": 0.0,
+        "min": 1074,
+        "max": 1074,
+        "sum": 2148
+      },
+      {
+        "order_id": 1073,
+        "count": 1,
+        "mean": 1073.0,
+        "median": 1073.0,
+        "std": null,
+        "min": 1073,
+        "max": 1073,
+        "sum": 1073
+      },
+      {
+        "order_id": 1072,
+        "count": 1,
+        "mean": 1072.0,
+        "median": 1072.0,
+        "std": null,
+        "min": 1072,
+        "max": 1072,
+        "sum": 1072
+      },
+      {
+        "order_id": 1071,
+        "count": 1,
+        "mean": 1071.0,
+        "median": 1071.0,
+        "std": null,
+        "min": 1071,
+        "max": 1071,
+        "sum": 1071
+      },
+      {
+        "order_id": 1070,
+        "count": 1,
+        "mean": 1070.0,
+        "median": 1070.0,
+        "std": null,
+        "min": 1070,
+        "max": 1070,
+        "sum": 1070
+      },
+      {
+        "order_id": 1069,
+        "count": 1,
+        "mean": 1069.0,
+        "median": 1069.0,
+        "std": null,
+        "min": 1069,
+        "max": 1069,
+        "sum": 1069
+      },
+      {
+        "order_id": 1068,
+        "count": 1,
+        "mean": 1068.0,
+        "median": 1068.0,
+        "std": null,
+        "min": 1068,
+        "max": 1068,
+        "sum": 1068
+      },
+      {
+        "order_id": 1067,
+        "count": 1,
+        "mean": 1067.0,
+        "median": 1067.0,
+        "std": null,
+        "min": 1067,
+        "max": 1067,
+        "sum": 1067
+      },
+      {
+        "order_id": 1066,
+        "count": 1,
+        "mean": 1066.0,
+        "median": 1066.0,
+        "std": null,
+        "min": 1066,
+        "max": 1066,
+        "sum": 1066
+      },
+      {
+        "order_id": 1065,
+        "count": 1,
+        "mean": 1065.0,
+        "median": 1065.0,
+        "std": null,
+        "min": 1065,
+        "max": 1065,
+        "sum": 1065
+      },
+      {
+        "order_id": 1064,
+        "count": 1,
+        "mean": 1064.0,
+        "median": 1064.0,
+        "std": null,
+        "min": 1064,
+        "max": 1064,
+        "sum": 1064
+      },
+      {
+        "order_id": 1063,
+        "count": 1,
+        "mean": 1063.0,
+        "median": 1063.0,
+        "std": null,
+        "min": 1063,
+        "max": 1063,
+        "sum": 1063
+      },
+      {
+        "order_id": 1062,
+        "count": 1,
+        "mean": 1062.0,
+        "median": 1062.0,
+        "std": null,
+        "min": 1062,
+        "max": 1062,
+        "sum": 1062
+      },
+      {
+        "order_id": 1061,
+        "count": 1,
+        "mean": 1061.0,
+        "median": 1061.0,
+        "std": null,
+        "min": 1061,
+        "max": 1061,
+        "sum": 1061
+      },
+      {
+        "order_id": 1060,
+        "count": 1,
+        "mean": 1060.0,
+        "median": 1060.0,
+        "std": null,
+        "min": 1060,
+        "max": 1060,
+        "sum": 1060
+      },
+      {
+        "order_id": 1059,
+        "count": 1,
+        "mean": 1059.0,
+        "median": 1059.0,
+        "std": null,
+        "min": 1059,
+        "max": 1059,
+        "sum": 1059
+      },
+      {
+        "order_id": 1058,
+        "count": 1,
+        "mean": 1058.0,
+        "median": 1058.0,
+        "std": null,
+        "min": 1058,
+        "max": 1058,
+        "sum": 1058
+      },
+      {
+        "order_id": 1057,
+        "count": 1,
+        "mean": 1057.0,
+        "median": 1057.0,
+        "std": null,
+        "min": 1057,
+        "max": 1057,
+        "sum": 1057
+      },
+      {
+        "order_id": 1056,
+        "count": 1,
+        "mean": 1056.0,
+        "median": 1056.0,
+        "std": null,
+        "min": 1056,
+        "max": 1056,
+        "sum": 1056
+      },
+      {
+        "order_id": 1055,
+        "count": 1,
+        "mean": 1055.0,
+        "median": 1055.0,
+        "std": null,
+        "min": 1055,
+        "max": 1055,
+        "sum": 1055
+      },
+      {
+        "order_id": 1054,
+        "count": 1,
+        "mean": 1054.0,
+        "median": 1054.0,
+        "std": null,
+        "min": 1054,
+        "max": 1054,
+        "sum": 1054
+      },
+      {
+        "order_id": 1053,
+        "count": 1,
+        "mean": 1053.0,
+        "median": 1053.0,
+        "std": null,
+        "min": 1053,
+        "max": 1053,
+        "sum": 1053
+      },
+      {
+        "order_id": 1052,
+        "count": 1,
+        "mean": 1052.0,
+        "median": 1052.0,
+        "std": null,
+        "min": 1052,
+        "max": 1052,
+        "sum": 1052
+      },
+      {
+        "order_id": 1051,
+        "count": 1,
+        "mean": 1051.0,
+        "median": 1051.0,
+        "std": null,
+        "min": 1051,
+        "max": 1051,
+        "sum": 1051
+      },
+      {
+        "order_id": 1050,
+        "count": 1,
+        "mean": 1050.0,
+        "median": 1050.0,
+        "std": null,
+        "min": 1050,
+        "max": 1050,
+        "sum": 1050
+      },
+      {
+        "order_id": 1049,
+        "count": 1,
+        "mean": 1049.0,
+        "median": 1049.0,
+        "std": null,
+        "min": 1049,
+        "max": 1049,
+        "sum": 1049
+      },
+      {
+        "order_id": 1048,
+        "count": 1,
+        "mean": 1048.0,
+        "median": 1048.0,
+        "std": null,
+        "min": 1048,
+        "max": 1048,
+        "sum": 1048
+      },
+      {
+        "order_id": 1047,
+        "count": 1,
+        "mean": 1047.0,
+        "median": 1047.0,
+        "std": null,
+        "min": 1047,
+        "max": 1047,
+        "sum": 1047
+      },
+      {
+        "order_id": 1046,
+        "count": 1,
+        "mean": 1046.0,
+        "median": 1046.0,
+        "std": null,
+        "min": 1046,
+        "max": 1046,
+        "sum": 1046
+      },
+      {
+        "order_id": 1045,
+        "count": 1,
+        "mean": 1045.0,
+        "median": 1045.0,
+        "std": null,
+        "min": 1045,
+        "max": 1045,
+        "sum": 1045
+      },
+      {
+        "order_id": 1044,
+        "count": 1,
+        "mean": 1044.0,
+        "median": 1044.0,
+        "std": null,
+        "min": 1044,
+        "max": 1044,
+        "sum": 1044
+      },
+      {
+        "order_id": 1043,
+        "count": 1,
+        "mean": 1043.0,
+        "median": 1043.0,
+        "std": null,
+        "min": 1043,
+        "max": 1043,
+        "sum": 1043
+      },
+      {
+        "order_id": 1042,
+        "count": 1,
+        "mean": 1042.0,
+        "median": 1042.0,
+        "std": null,
+        "min": 1042,
+        "max": 1042,
+        "sum": 1042
+      },
+      {
+        "order_id": 1041,
+        "count": 1,
+        "mean": 1041.0,
+        "median": 1041.0,
+        "std": null,
+        "min": 1041,
+        "max": 1041,
+        "sum": 1041
+      },
+      {
+        "order_id": 1040,
+        "count": 1,
+        "mean": 1040.0,
+        "median": 1040.0,
+        "std": null,
+        "min": 1040,
+        "max": 1040,
+        "sum": 1040
+      },
+      {
+        "order_id": 1039,
+        "count": 1,
+        "mean": 1039.0,
+        "median": 1039.0,
+        "std": null,
+        "min": 1039,
+        "max": 1039,
+        "sum": 1039
+      },
+      {
+        "order_id": 1038,
+        "count": 1,
+        "mean": 1038.0,
+        "median": 1038.0,
+        "std": null,
+        "min": 1038,
+        "max": 1038,
+        "sum": 1038
+      },
+      {
+        "order_id": 1037,
+        "count": 1,
+        "mean": 1037.0,
+        "median": 1037.0,
+        "std": null,
+        "min": 1037,
+        "max": 1037,
+        "sum": 1037
+      },
+      {
+        "order_id": 1036,
+        "count": 1,
+        "mean": 1036.0,
+        "median": 1036.0,
+        "std": null,
+        "min": 1036,
+        "max": 1036,
+        "sum": 1036
+      },
+      {
+        "order_id": 1035,
+        "count": 1,
+        "mean": 1035.0,
+        "median": 1035.0,
+        "std": null,
+        "min": 1035,
+        "max": 1035,
+        "sum": 1035
+      },
+      {
+        "order_id": 1034,
+        "count": 1,
+        "mean": 1034.0,
+        "median": 1034.0,
+        "std": null,
+        "min": 1034,
+        "max": 1034,
+        "sum": 1034
+      },
+      {
+        "order_id": 1033,
+        "count": 1,
+        "mean": 1033.0,
+        "median": 1033.0,
+        "std": null,
+        "min": 1033,
+        "max": 1033,
+        "sum": 1033
+      },
+      {
+        "order_id": 1032,
+        "count": 1,
+        "mean": 1032.0,
+        "median": 1032.0,
+        "std": null,
+        "min": 1032,
+        "max": 1032,
+        "sum": 1032
+      },
+      {
+        "order_id": 1031,
+        "count": 1,
+        "mean": 1031.0,
+        "median": 1031.0,
+        "std": null,
+        "min": 1031,
+        "max": 1031,
+        "sum": 1031
+      },
+      {
+        "order_id": 1030,
+        "count": 1,
+        "mean": 1030.0,
+        "median": 1030.0,
+        "std": null,
+        "min": 1030,
+        "max": 1030,
+        "sum": 1030
+      },
+      {
+        "order_id": 1029,
+        "count": 1,
+        "mean": 1029.0,
+        "median": 1029.0,
+        "std": null,
+        "min": 1029,
+        "max": 1029,
+        "sum": 1029
+      },
+      {
+        "order_id": 1028,
+        "count": 1,
+        "mean": 1028.0,
+        "median": 1028.0,
+        "std": null,
+        "min": 1028,
+        "max": 1028,
+        "sum": 1028
+      },
+      {
+        "order_id": 1027,
+        "count": 1,
+        "mean": 1027.0,
+        "median": 1027.0,
+        "std": null,
+        "min": 1027,
+        "max": 1027,
+        "sum": 1027
+      },
+      {
+        "order_id": 1026,
+        "count": 1,
+        "mean": 1026.0,
+        "median": 1026.0,
+        "std": null,
+        "min": 1026,
+        "max": 1026,
+        "sum": 1026
+      },
+      {
+        "order_id": 1025,
+        "count": 1,
+        "mean": 1025.0,
+        "median": 1025.0,
+        "std": null,
+        "min": 1025,
+        "max": 1025,
+        "sum": 1025
+      },
+      {
+        "order_id": 1024,
+        "count": 1,
+        "mean": 1024.0,
+        "median": 1024.0,
+        "std": null,
+        "min": 1024,
+        "max": 1024,
+        "sum": 1024
+      },
+      {
+        "order_id": 1023,
+        "count": 1,
+        "mean": 1023.0,
+        "median": 1023.0,
+        "std": null,
+        "min": 1023,
+        "max": 1023,
+        "sum": 1023
+      },
+      {
+        "order_id": 1022,
+        "count": 1,
+        "mean": 1022.0,
+        "median": 1022.0,
+        "std": null,
+        "min": 1022,
+        "max": 1022,
+        "sum": 1022
+      },
+      {
+        "order_id": 1021,
+        "count": 1,
+        "mean": 1021.0,
+        "median": 1021.0,
+        "std": null,
+        "min": 1021,
+        "max": 1021,
+        "sum": 1021
+      },
+      {
+        "order_id": 1020,
+        "count": 1,
+        "mean": 1020.0,
+        "median": 1020.0,
+        "std": null,
+        "min": 1020,
+        "max": 1020,
+        "sum": 1020
+      },
+      {
+        "order_id": 1019,
+        "count": 1,
+        "mean": 1019.0,
+        "median": 1019.0,
+        "std": null,
+        "min": 1019,
+        "max": 1019,
+        "sum": 1019
+      },
+      {
+        "order_id": 1018,
+        "count": 1,
+        "mean": 1018.0,
+        "median": 1018.0,
+        "std": null,
+        "min": 1018,
+        "max": 1018,
+        "sum": 1018
+      },
+      {
+        "order_id": 1017,
+        "count": 1,
+        "mean": 1017.0,
+        "median": 1017.0,
+        "std": null,
+        "min": 1017,
+        "max": 1017,
+        "sum": 1017
+      },
+      {
+        "order_id": 1016,
+        "count": 1,
+        "mean": 1016.0,
+        "median": 1016.0,
+        "std": null,
+        "min": 1016,
+        "max": 1016,
+        "sum": 1016
+      },
+      {
+        "order_id": 1015,
+        "count": 1,
+        "mean": 1015.0,
+        "median": 1015.0,
+        "std": null,
+        "min": 1015,
+        "max": 1015,
+        "sum": 1015
+      },
+      {
+        "order_id": 1014,
+        "count": 1,
+        "mean": 1014.0,
+        "median": 1014.0,
+        "std": null,
+        "min": 1014,
+        "max": 1014,
+        "sum": 1014
+      },
+      {
+        "order_id": 1013,
+        "count": 1,
+        "mean": 1013.0,
+        "median": 1013.0,
+        "std": null,
+        "min": 1013,
+        "max": 1013,
+        "sum": 1013
+      },
+      {
+        "order_id": 1012,
+        "count": 1,
+        "mean": 1012.0,
+        "median": 1012.0,
+        "std": null,
+        "min": 1012,
+        "max": 1012,
+        "sum": 1012
+      },
+      {
+        "order_id": 1011,
+        "count": 1,
+        "mean": 1011.0,
+        "median": 1011.0,
+        "std": null,
+        "min": 1011,
+        "max": 1011,
+        "sum": 1011
+      },
+      {
+        "order_id": 1010,
+        "count": 1,
+        "mean": 1010.0,
+        "median": 1010.0,
+        "std": null,
+        "min": 1010,
+        "max": 1010,
+        "sum": 1010
+      },
+      {
+        "order_id": 1009,
+        "count": 1,
+        "mean": 1009.0,
+        "median": 1009.0,
+        "std": null,
+        "min": 1009,
+        "max": 1009,
+        "sum": 1009
+      },
+      {
+        "order_id": 1008,
+        "count": 1,
+        "mean": 1008.0,
+        "median": 1008.0,
+        "std": null,
+        "min": 1008,
+        "max": 1008,
+        "sum": 1008
+      },
+      {
+        "order_id": 1007,
+        "count": 1,
+        "mean": 1007.0,
+        "median": 1007.0,
+        "std": null,
+        "min": 1007,
+        "max": 1007,
+        "sum": 1007
+      },
+      {
+        "order_id": 1006,
+        "count": 1,
+        "mean": 1006.0,
+        "median": 1006.0,
+        "std": null,
+        "min": 1006,
+        "max": 1006,
+        "sum": 1006
+      },
+      {
+        "order_id": 1005,
+        "count": 1,
+        "mean": 1005.0,
+        "median": 1005.0,
+        "std": null,
+        "min": 1005,
+        "max": 1005,
+        "sum": 1005
+      },
+      {
+        "order_id": 1004,
+        "count": 1,
+        "mean": 1004.0,
+        "median": 1004.0,
+        "std": null,
+        "min": 1004,
+        "max": 1004,
+        "sum": 1004
+      },
+      {
+        "order_id": 1003,
+        "count": 1,
+        "mean": 1003.0,
+        "median": 1003.0,
+        "std": null,
+        "min": 1003,
+        "max": 1003,
+        "sum": 1003
+      },
+      {
+        "order_id": 1002,
+        "count": 1,
+        "mean": 1002.0,
+        "median": 1002.0,
+        "std": null,
+        "min": 1002,
+        "max": 1002,
+        "sum": 1002
+      },
+      {
+        "order_id": 1001,
+        "count": 1,
+        "mean": 1001.0,
+        "median": 1001.0,
+        "std": null,
+        "min": 1001,
+        "max": 1001,
+        "sum": 1001
+      }
+    ],
+    "rows_above_group_average": 0,
+    "merged_sample": [
+      {
+        "order_id": 1001,
+        "region": "North",
+        "category": "Grocery",
+        "units_sold": 74,
+        "unit_price": 25.96,
+        "customer_rating": 4.14,
+        "delivery_days": 4.0,
+        "revenue": 1921.04,
+        "order_id_group_mean": 1001.0
+      },
+      {
+        "order_id": 1002,
+        "region": "West",
+        "category": "Toys",
+        "units_sold": 93,
+        "unit_price": 442.65,
+        "customer_rating": 4.88,
+        "delivery_days": 10.0,
+        "revenue": 41166.45,
+        "order_id_group_mean": 1002.0
+      },
+      {
+        "order_id": 1003,
+        "region": "East",
+        "category": "Electronics",
+        "units_sold": 88,
+        "unit_price": 356.24,
+        "customer_rating": 2.83,
+        "delivery_days": 13.0,
+        "revenue": 31349.12,
+        "order_id_group_mean": 1003.0
+      },
+      {
+        "order_id": 1004,
+        "region": "South",
+        "category": "Toys",
+        "units_sold": 17,
+        "unit_price": 90.7,
+        "customer_rating": 3.3,
+        "delivery_days": 13.0,
+        "revenue": 1541.9,
+        "order_id_group_mean": 1004.0
+      },
+      {
+        "order_id": 1005,
+        "region": "South",
+        "category": "Apparel",
+        "units_sold": 99,
+        "unit_price": 50.4,
+        "customer_rating": 3.65,
+        "delivery_days": 11.0,
+        "revenue": 4989.6,
+        "order_id_group_mean": 1005.0
+      }
+    ]
+  },
+  "statistics": {
+    "order_id": {
+      "count": 310,
+      "mean": 1151.1903225806452,
+      "median": 1151.5,
+      "std": 85.96026409406703,
+      "variance": 7389.167003121748,
+      "min": 1001.0,
+      "max": 1300.0,
+      "range": 299.0,
+      "percentiles": {
+        "p25": 1077.25,
+        "p50": 1151.5,
+        "p75": 1224.75,
+        "p90": 1270.1,
+        "p99": 1296.91
+      },
+      "skew_proxy": -0.010943504545537329,
+      "iqr_bounds": {
+        "lower": 856.0,
+        "upper": 1446.0
+      },
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0,
+      "sum": 356869.0,
+      "cumulative_sum_tail": [
+        352099.0,
+        353276.0,
+        354350.0,
+        355626.0,
+        356869.0
+      ],
+      "sqrt_mean": 33.92919572552001,
+      "log1p_mean": 7.049420038183549
+    },
+    "units_sold": {
+      "count": 310,
+      "mean": 60.8741935483871,
+      "median": 64.0,
+      "std": 35.48884847786865,
+      "variance": 1259.4583662851198,
+      "min": 1.0,
+      "max": 119.0,
+      "range": 118.0,
+      "percentiles": {
+        "p25": 29.0,
+        "p50": 64.0,
+        "p75": 92.0,
+        "p90": 109.0,
+        "p99": 117.91000000000003
+      },
+      "skew_proxy": -0.1331264215033816,
+      "iqr_bounds": {
+        "lower": -65.5,
+        "upper": 186.5
+      },
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0,
+      "sum": 18871.0,
+      "cumulative_sum_tail": [
+        18638.0,
+        18689.0,
+        18701.0,
+        18762.0,
+        18871.0
+      ],
+      "sqrt_mean": 7.802191586239542,
+      "log1p_mean": 4.125103187242496
+    },
+    "unit_price": {
+      "count": 291,
+      "mean": 294.38742198711657,
+      "median": 249.6,
+      "std": 395.90849849897677,
+      "variance": 156743.5391837143,
+      "min": 5.61,
+      "max": 3807.6660075367777,
+      "range": 3802.0560075367775,
+      "percentiles": {
+        "p25": 126.21000000000001,
+        "p50": 249.6,
+        "p75": 376.73,
+        "p90": 451.76,
+        "p99": 2909.8275058672975
+      },
+      "skew_proxy": 6.309900606363553,
+      "iqr_bounds": {
+        "lower": -249.57000000000002,
+        "upper": 752.51
+      },
+      "iqr_outlier_count": 5,
+      "zscore_outlier_count": 5,
+      "sum": 85666.73979825091,
+      "cumulative_sum_tail": [
+        84819.74979825092,
+        85217.61979825092,
+        85520.03979825092,
+        85545.36979825092,
+        85666.73979825091
+      ],
+      "sqrt_mean": 17.157721934660106,
+      "log1p_mean": 5.688287789593981
+    },
+    "customer_rating": {
+      "count": 290,
+      "mean": 4.173103448275861,
+      "median": 4.22,
+      "std": 0.5667810101232973,
+      "variance": 0.3212407134363853,
+      "min": 2.01,
+      "max": 5.0,
+      "range": 2.99,
+      "percentiles": {
+        "p25": 3.8225,
+        "p50": 4.22,
+        "p75": 4.58,
+        "p90": 4.972,
+        "p99": 5.0
+      },
+      "skew_proxy": -0.5814199506220775,
+      "iqr_bounds": {
+        "lower": 2.6862499999999994,
+        "upper": 5.7162500000000005
+      },
+      "iqr_outlier_count": 3,
+      "zscore_outlier_count": 2,
+      "sum": 1210.1999999999998,
+      "cumulative_sum_tail": [
+        1193.0500000000009,
+        1197.270000000001,
+        1201.980000000001,
+        1205.770000000001,
+        1210.200000000001
+      ],
+      "sqrt_mean": 2.0428175269161613,
+      "log1p_mean": 1.643472788555016
+    },
+    "delivery_days": {
+      "count": 292,
+      "mean": 7.6438356164383565,
+      "median": 7.5,
+      "std": 4.030261771346965,
+      "variance": 16.24300994558078,
+      "min": 1.0,
+      "max": 14.0,
+      "range": 13.0,
+      "percentiles": {
+        "p25": 4.0,
+        "p50": 7.5,
+        "p75": 11.0,
+        "p90": 13.0,
+        "p99": 14.0
+      },
+      "skew_proxy": -0.001725741373375008,
+      "iqr_bounds": {
+        "lower": -6.5,
+        "upper": 21.5
+      },
+      "iqr_outlier_count": 0,
+      "zscore_outlier_count": 0,
+      "sum": 2232.0,
+      "cumulative_sum_tail": [
+        2185.0,
+        2198.0,
+        2208.0,
+        2221.0,
+        2232.0
+      ],
+      "sqrt_mean": 2.7647487438171225,
+      "log1p_mean": 2.156846421392822
+    },
+    "revenue": {
+      "count": 310,
+      "mean": 15376.098290322583,
+      "median": 11716.95,
+      "std": 13760.431761828879,
+      "variance": 189349482.27194902,
+      "min": 69.84,
+      "max": 58859.78,
+      "range": 58789.94,
+      "percentiles": {
+        "p25": 3649.5975,
+        "p50": 11716.95,
+        "p75": 24289.055,
+        "p90": 36052.67600000001,
+        "p99": 55115.41060000001
+      },
+      "skew_proxy": 0.9480223790355019,
+      "iqr_bounds": {
+        "lower": -27309.58875,
+        "upper": 55248.24125
+      },
+      "iqr_outlier_count": 3,
+      "zscore_outlier_count": 2,
+      "sum": 4766590.470000001,
+      "cumulative_sum_tail": [
+        4727895.6000000015,
+        4748186.970000002,
+        4751816.010000002,
+        4753361.1400000015,
+        4766590.470000002
+      ],
+      "sqrt_mean": 124.00039633131252,
+      "log1p_mean": 9.640634557530289
+    }
+  },
+  "quality": {
+    "overall_score": 97.8,
+    "grade": "A",
+    "verdict": "Excellent \u2014 production ready",
+    "components": {
+      "completeness_pct": 97.7,
+      "uniqueness_pct": 96.77,
+      "consistency_pct": 99.39
+    }
+  },
+  "preview": [
+    {
+      "order_id": 1001,
+      "region": "North",
+      "category": "Grocery",
+      "units_sold": 74,
+      "unit_price": 25.96,
+      "customer_rating": 4.14,
+      "delivery_days": 4.0,
+      "revenue": 1921.04
+    },
+    {
+      "order_id": 1002,
+      "region": "West",
+      "category": "Toys",
+      "units_sold": 93,
+      "unit_price": 442.65,
+      "customer_rating": 4.88,
+      "delivery_days": 10.0,
+      "revenue": 41166.45
+    },
+    {
+      "order_id": 1003,
+      "region": "East",
+      "category": "Electronics",
+      "units_sold": 88,
+      "unit_price": 356.24,
+      "customer_rating": 2.83,
+      "delivery_days": 13.0,
+      "revenue": 31349.12
+    },
+    {
+      "order_id": 1004,
+      "region": "South",
+      "category": "Toys",
+      "units_sold": 17,
+      "unit_price": 90.7,
+      "customer_rating": 3.3,
+      "delivery_days": 13.0,
+      "revenue": 1541.9
+    },
+    {
+      "order_id": 1005,
+      "region": "South",
+      "category": "Apparel",
+      "units_sold": 99,
+      "unit_price": 50.4,
+      "customer_rating": 3.65,
+      "delivery_days": 11.0,
+      "revenue": 4989.6
+    },
+    {
+      "order_id": 1006,
+      "region": "West",
+      "category": "Electronics",
+      "units_sold": 64,
+      "unit_price": 95.85,
+      "customer_rating": 5.0,
+      "delivery_days": 3.0,
+      "revenue": 6134.4
+    },
+    {
+      "order_id": 1007,
+      "region": "North",
+      "category": "Grocery",
+      "units_sold": 39,
+      "unit_price": 490.11,
+      "customer_rating": 4.37,
+      "delivery_days": 14.0,
+      "revenue": 19114.29
+    },
+    {
+      "order_id": 1008,
+      "region": "East",
+      "category": "Apparel",
+      "units_sold": 62,
+      "unit_price": 231.99,
+      "customer_rating": 4.66,
+      "delivery_days": 8.0,
+      "revenue": 14383.38
+    },
+    {
+      "order_id": 1009,
+      "region": "North",
+      "category": "Grocery",
+      "units_sold": 116,
+      "unit_price": 393.12,
+      "customer_rating": 3.52,
+      "delivery_days": 8.0,
+      "revenue": 45601.92
+    },
+    {
+      "order_id": 1010,
+      "region": "North",
+      "category": "Electronics",
+      "units_sold": 103,
+      "unit_price": 320.02,
+      "customer_rating": 3.53,
+      "delivery_days": 10.0,
+      "revenue": 32962.06
+    }
+  ]
+}
